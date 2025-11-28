@@ -1,0 +1,69 @@
+com.example.smart_bin.app-jetified-lifecycle-livedata-core-ktx-2.7.0-0 C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\06bfe217064b7b158506b83df261b4f1\transformed\jetified-lifecycle-livedata-core-ktx-2.7.0\res
+com.example.smart_bin.app-jetified-play-services-auth-20.7.0-1 C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\159184b183ca4ac46c335aa37d22d3cf\transformed\jetified-play-services-auth-20.7.0\res
+com.example.smart_bin.app-jetified-datastore-preferences-release-2 C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\1b9e12089511d57e15bccf1a027d8611\transformed\jetified-datastore-preferences-release\res
+com.example.smart_bin.app-appcompat-1.1.0-3 C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\25fd6b04ef7d2817410dc960e7b6aad8\transformed\appcompat-1.1.0\res
+com.example.smart_bin.app-lifecycle-livedata-2.7.0-4 C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\26c8433c5a2bdf26b7903f91bf59fbcf\transformed\lifecycle-livedata-2.7.0\res
+com.example.smart_bin.app-transition-1.4.1-5 C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\295187619f4761ea83f815c6a8d4b78f\transformed\transition-1.4.1\res
+com.example.smart_bin.app-jetified-window-1.2.0-6 C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\2ab1d000ad26dff794e2315d9cf61c1a\transformed\jetified-window-1.2.0\res
+com.example.smart_bin.app-jetified-savedstate-1.2.1-7 C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\3d946790f57d7b08b9f241a98b6e4822\transformed\jetified-savedstate-1.2.1\res
+com.example.smart_bin.app-jetified-activity-ktx-1.10.1-8 C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\42f43e24e8a948750119943192fe6d8d\transformed\jetified-activity-ktx-1.10.1\res
+com.example.smart_bin.app-jetified-startup-runtime-1.1.1-9 C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\43043dc6d24b4d89414e297c0841765d\transformed\jetified-startup-runtime-1.1.1\res
+com.example.smart_bin.app-jetified-lifecycle-runtime-ktx-2.7.0-10 C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\450a1a8e9bc76cae9831a2ad81974a77\transformed\jetified-lifecycle-runtime-ktx-2.7.0\res
+com.example.smart_bin.app-jetified-core-viewtree-1.0.0-11 C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\45cd8afbe3f6ed64c756449a701b79a7\transformed\jetified-core-viewtree-1.0.0\res
+com.example.smart_bin.app-core-1.13.1-12 C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\52bc4cd5b96a5ffc4a25abc7db2b94d7\transformed\core-1.13.1\res
+com.example.smart_bin.app-jetified-core-common-2.0.3-13 C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\599dbc147e081c7be1a95e6c6be68df7\transformed\jetified-core-common-2.0.3\res
+com.example.smart_bin.app-recyclerview-1.0.0-14 C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\6024cd516c9308a0ac889a8a8e1c7ab5\transformed\recyclerview-1.0.0\res
+com.example.smart_bin.app-localbroadcastmanager-1.1.0-15 C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\629f3874f24eab423d102f258d1220c8\transformed\localbroadcastmanager-1.1.0\res
+com.example.smart_bin.app-jetified-window-java-1.2.0-16 C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\68a055936eb5f00053edf93350e51ec2\transformed\jetified-window-java-1.2.0\res
+com.example.smart_bin.app-lifecycle-viewmodel-2.7.0-17 C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\6b50de177179c59c8241763c7c36e756\transformed\lifecycle-viewmodel-2.7.0\res
+com.example.smart_bin.app-jetified-firebase-messaging-24.1.2-18 C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\6e0fc76907018d19f4d945ded4c0c324\transformed\jetified-firebase-messaging-24.1.2\res
+com.example.smart_bin.app-jetified-core-ktx-1.13.1-19 C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\70228d17e31b483765c9f3e1327cd35a\transformed\jetified-core-ktx-1.13.1\res
+com.example.smart_bin.app-jetified-datastore-preferences-core-release-20 C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\704b2b47fd2076ece00e1fab22670253\transformed\jetified-datastore-preferences-core-release\res
+com.example.smart_bin.app-jetified-core-1.0.0-21 C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\73751e47af800515dfd40790335a043d\transformed\jetified-core-1.0.0\res
+com.example.smart_bin.app-jetified-lifecycle-viewmodel-savedstate-2.7.0-22 C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\742109bc069d11fea179db07cc1ddd79\transformed\jetified-lifecycle-viewmodel-savedstate-2.7.0\res
+com.example.smart_bin.app-fragment-1.7.1-23 C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\79630ff34489a8894dcce0aeb9499351\transformed\fragment-1.7.1\res
+com.example.smart_bin.app-jetified-ads-adservices-java-1.1.0-beta11-24 C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\7afb59f1b7ac880aea49342186b8d48e\transformed\jetified-ads-adservices-java-1.1.0-beta11\res
+com.example.smart_bin.app-lifecycle-runtime-2.7.0-25 C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\82387bc0aaf4291bd2b3d1314780c496\transformed\lifecycle-runtime-2.7.0\res
+com.example.smart_bin.app-jetified-activity-1.10.1-26 C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\9131c75af287a716bf02536cb9bdd587\transformed\jetified-activity-1.10.1\res
+com.example.smart_bin.app-jetified-savedstate-ktx-1.2.1-27 C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\91c7b00b6041eaaa524a9d0d9f61d7b0\transformed\jetified-savedstate-ktx-1.2.1\res
+com.example.smart_bin.app-jetified-profileinstaller-1.4.0-28 C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\94510b264e192998a6153006e3f53c86\transformed\jetified-profileinstaller-1.4.0\res
+com.example.smart_bin.app-jetified-play-services-base-18.5.0-29 C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\991886cf1b45d16e32bbbf960aad85a1\transformed\jetified-play-services-base-18.5.0\res
+com.example.smart_bin.app-jetified-firebase-common-21.0.0-30 C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\9b0c6b44787ae2b078ff7d5588d0b9be\transformed\jetified-firebase-common-21.0.0\res
+com.example.smart_bin.app-lifecycle-livedata-core-2.7.0-31 C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\a207a3b1ecce285bddb631109c28ac34\transformed\lifecycle-livedata-core-2.7.0\res
+com.example.smart_bin.app-jetified-annotation-experimental-1.4.0-32 C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\a72dc9fef3cc6c2db54a3742dea02772\transformed\jetified-annotation-experimental-1.4.0\res
+com.example.smart_bin.app-jetified-play-services-basement-18.5.0-33 C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\b1e8ff36921186ad3e72da6724604ef9\transformed\jetified-play-services-basement-18.5.0\res
+com.example.smart_bin.app-jetified-lifecycle-process-2.7.0-34 C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\b33affb23541a5fa5cdabb73c1ba1849\transformed\jetified-lifecycle-process-2.7.0\res
+com.example.smart_bin.app-jetified-fragment-ktx-1.7.1-35 C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\b349cf3192adfee984974888ed17104e\transformed\jetified-fragment-ktx-1.7.1\res
+com.example.smart_bin.app-preference-1.2.1-36 C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\bab7b2a8603ec8c9ddacc62fa0eaadd9\transformed\preference-1.2.1\res
+com.example.smart_bin.app-jetified-ads-adservices-1.1.0-beta11-37 C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\bbbc481738cab471befcfd199b61aa8f\transformed\jetified-ads-adservices-1.1.0-beta11\res
+com.example.smart_bin.app-coordinatorlayout-1.0.0-38 C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\bcaa69b8325aa889b7037c21e352ef02\transformed\coordinatorlayout-1.0.0\res
+com.example.smart_bin.app-browser-1.4.0-39 C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\d46a0aec872a6576e5bf4e272ba1f6e3\transformed\browser-1.4.0\res
+com.example.smart_bin.app-jetified-credentials-1.2.0-rc01-40 C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\d58c1a7abfbe6376ab95939f1f3865a8\transformed\jetified-credentials-1.2.0-rc01\res
+com.example.smart_bin.app-jetified-appcompat-resources-1.1.0-41 C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\dc3a8d5e94445f52d401213b63f54fff\transformed\jetified-appcompat-resources-1.1.0\res
+com.example.smart_bin.app-jetified-tracing-1.2.0-42 C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\e44aac905f44d717748d9296470475ff\transformed\jetified-tracing-1.2.0\res
+com.example.smart_bin.app-exifinterface-1.4.1-43 C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\e8dadaa0c08f37eefa8fd22d8d4ec311\transformed\exifinterface-1.4.1\res
+com.example.smart_bin.app-core-runtime-2.2.0-44 C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\e9fd3553bde0815f00b7be602acd9cb2\transformed\core-runtime-2.2.0\res
+com.example.smart_bin.app-jetified-datastore-core-release-45 C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\ef617b5e02b87beaca102da7015658bd\transformed\jetified-datastore-core-release\res
+com.example.smart_bin.app-slidingpanelayout-1.2.0-46 C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\f1f1e6498fc0ac604475421e0dac7d7f\transformed\slidingpanelayout-1.2.0\res
+com.example.smart_bin.app-jetified-lifecycle-viewmodel-ktx-2.7.0-47 C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\f3765d1ea7c9590bfe6a798a85ef2855\transformed\jetified-lifecycle-viewmodel-ktx-2.7.0\res
+com.example.smart_bin.app-jetified-credentials-play-services-auth-1.2.0-rc01-48 C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\f57eb57f059a995d71f5dc4a93b85ca0\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\res
+com.example.smart_bin.app-jetified-datastore-release-49 C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\fac2b192c40140b063a3ffb544e27f87\transformed\jetified-datastore-release\res
+com.example.smart_bin.app-release-50 C:\Users\ZBOOK PRO\AppData\Local\Pub\Cache\hosted\pub.dev\cloud_firestore-5.6.12\android\build\intermediates\packaged_res\release\packageReleaseResources
+com.example.smart_bin.app-release-51 C:\Users\ZBOOK PRO\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_analytics-11.6.0\android\build\intermediates\packaged_res\release\packageReleaseResources
+com.example.smart_bin.app-release-52 C:\Users\ZBOOK PRO\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_auth-5.7.0\android\build\intermediates\packaged_res\release\packageReleaseResources
+com.example.smart_bin.app-release-53 C:\Users\ZBOOK PRO\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_core-3.15.2\android\build\intermediates\packaged_res\release\packageReleaseResources
+com.example.smart_bin.app-release-54 C:\Users\ZBOOK PRO\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_messaging-15.2.10\android\build\intermediates\packaged_res\release\packageReleaseResources
+com.example.smart_bin.app-release-55 C:\Users\ZBOOK PRO\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_storage-12.4.10\android\build\intermediates\packaged_res\release\packageReleaseResources
+com.example.smart_bin.app-release-56 C:\Users\ZBOOK PRO\AppData\Local\Pub\Cache\hosted\pub.dev\flutter_plugin_android_lifecycle-2.0.32\android\build\intermediates\packaged_res\release\packageReleaseResources
+com.example.smart_bin.app-release-57 C:\Users\ZBOOK PRO\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker_android-0.8.13+8\android\build\intermediates\packaged_res\release\packageReleaseResources
+com.example.smart_bin.app-release-58 C:\Users\ZBOOK PRO\AppData\Local\Pub\Cache\hosted\pub.dev\path_provider_android-2.2.21\android\build\intermediates\packaged_res\release\packageReleaseResources
+com.example.smart_bin.app-release-59 C:\Users\ZBOOK PRO\AppData\Local\Pub\Cache\hosted\pub.dev\shared_preferences_android-2.4.16\android\build\intermediates\packaged_res\release\packageReleaseResources
+com.example.smart_bin.app-google-services-60 D:\smart_bin\android\app\build\generated\res\google-services\release
+com.example.smart_bin.app-pngs-61 D:\smart_bin\android\app\build\generated\res\pngs\release
+com.example.smart_bin.app-resValues-62 D:\smart_bin\android\app\build\generated\res\resValues\release
+com.example.smart_bin.app-packageReleaseResources-63 D:\smart_bin\android\app\build\intermediates\incremental\release\packageReleaseResources\merged.dir
+com.example.smart_bin.app-packageReleaseResources-64 D:\smart_bin\android\app\build\intermediates\incremental\release\packageReleaseResources\stripped.dir
+com.example.smart_bin.app-merged-not-compiled-resources-65 D:\smart_bin\android\app\build\intermediates\merged-not-compiled-resources\release
+com.example.smart_bin.app-release-66 D:\smart_bin\android\app\build\intermediates\merged_res\release\mergeReleaseResources
+com.example.smart_bin.app-main-67 D:\smart_bin\android\app\src\main\res
+com.example.smart_bin.app-release-68 D:\smart_bin\android\app\src\release\res

@@ -1,0 +1,677 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.example.smart_bin"
+4    android:versionCode="1"
+5    android:versionName="1.0.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="24"
+9        android:targetSdkVersion="36" />
+10    <!--
+11         The INTERNET permission is required for development. Specifically,
+12         the Flutter tool needs it to communicate with the running application
+13         to allow setting breakpoints, to provide hot reload, etc.
+14    -->
+15    <uses-permission android:name="android.permission.INTERNET" />
+15-->D:\smart_bin\android\app\src\main\AndroidManifest.xml:11:5-66
+15-->D:\smart_bin\android\app\src\main\AndroidManifest.xml:11:22-64
+16    <!-- ADD THIS PERMISSION -->
+17    <!-- for Android 13+ -->
+18    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" /> <!-- fallback for older devices -->
+18-->D:\smart_bin\android\app\src\main\AndroidManifest.xml:6:5-75
+18-->D:\smart_bin\android\app\src\main\AndroidManifest.xml:6:22-73
+19    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+19-->D:\smart_bin\android\app\src\main\AndroidManifest.xml:8:5-79
+19-->D:\smart_bin\android\app\src\main\AndroidManifest.xml:8:22-77
+20
+21    <queries>
+21-->D:\smart_bin\android\app\src\main\AndroidManifest.xml:44:5-49:15
+22        <intent>
+22-->D:\smart_bin\android\app\src\main\AndroidManifest.xml:45:9-48:18
+23            <action android:name="android.intent.action.PROCESS_TEXT" />
+23-->D:\smart_bin\android\app\src\main\AndroidManifest.xml:46:13-72
+23-->D:\smart_bin\android\app\src\main\AndroidManifest.xml:46:21-70
+24
+25            <data android:mimeType="text/plain" />
+25-->D:\smart_bin\android\app\src\main\AndroidManifest.xml:47:13-50
+25-->D:\smart_bin\android\app\src\main\AndroidManifest.xml:47:19-48
+26        </intent>
+27    </queries>
+28
+29    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+29-->[:firebase_analytics] C:\Users\ZBOOK PRO\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_analytics-11.6.0\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:7:5-79
+29-->[:firebase_analytics] C:\Users\ZBOOK PRO\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_analytics-11.6.0\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:7:22-76
+30    <uses-permission android:name="android.permission.WAKE_LOCK" /> <!-- Permissions options for the `notification` group -->
+30-->[:firebase_analytics] C:\Users\ZBOOK PRO\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_analytics-11.6.0\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:9:5-68
+30-->[:firebase_analytics] C:\Users\ZBOOK PRO\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_analytics-11.6.0\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:9:22-65
+31    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" /> <!-- Required by older versions of Google Play services to create IID tokens -->
+31-->[:firebase_messaging] C:\Users\ZBOOK PRO\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_messaging-15.2.10\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:11:5-77
+31-->[:firebase_messaging] C:\Users\ZBOOK PRO\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_messaging-15.2.10\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:11:22-74
+32    <uses-permission android:name="com.google.android.c2dm.permission.RECEIVE" />
+32-->[com.google.firebase:firebase-messaging:24.1.2] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\6e0fc76907018d19f4d945ded4c0c324\transformed\jetified-firebase-messaging-24.1.2\AndroidManifest.xml:26:5-82
+32-->[com.google.firebase:firebase-messaging:24.1.2] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\6e0fc76907018d19f4d945ded4c0c324\transformed\jetified-firebase-messaging-24.1.2\AndroidManifest.xml:26:22-79
+33    <uses-permission android:name="com.google.android.gms.permission.AD_ID" />
+33-->[com.google.android.gms:play-services-measurement-api:22.5.0] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\3b1831369336e20f0e6f87b4de5aed3d\transformed\jetified-play-services-measurement-api-22.5.0\AndroidManifest.xml:25:5-79
+33-->[com.google.android.gms:play-services-measurement-api:22.5.0] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\3b1831369336e20f0e6f87b4de5aed3d\transformed\jetified-play-services-measurement-api-22.5.0\AndroidManifest.xml:25:22-76
+34    <uses-permission android:name="android.permission.ACCESS_ADSERVICES_ATTRIBUTION" />
+34-->[com.google.android.gms:play-services-measurement-api:22.5.0] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\3b1831369336e20f0e6f87b4de5aed3d\transformed\jetified-play-services-measurement-api-22.5.0\AndroidManifest.xml:26:5-88
+34-->[com.google.android.gms:play-services-measurement-api:22.5.0] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\3b1831369336e20f0e6f87b4de5aed3d\transformed\jetified-play-services-measurement-api-22.5.0\AndroidManifest.xml:26:22-85
+35    <uses-permission android:name="android.permission.ACCESS_ADSERVICES_AD_ID" />
+35-->[com.google.android.gms:play-services-measurement-api:22.5.0] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\3b1831369336e20f0e6f87b4de5aed3d\transformed\jetified-play-services-measurement-api-22.5.0\AndroidManifest.xml:27:5-82
+35-->[com.google.android.gms:play-services-measurement-api:22.5.0] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\3b1831369336e20f0e6f87b4de5aed3d\transformed\jetified-play-services-measurement-api-22.5.0\AndroidManifest.xml:27:22-79
+36    <uses-permission android:name="com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE" />
+36-->[com.google.android.gms:play-services-measurement:22.5.0] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\938d535b4e9798add504caf75042e0d1\transformed\jetified-play-services-measurement-22.5.0\AndroidManifest.xml:26:5-110
+36-->[com.google.android.gms:play-services-measurement:22.5.0] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\938d535b4e9798add504caf75042e0d1\transformed\jetified-play-services-measurement-22.5.0\AndroidManifest.xml:26:22-107
+37    <uses-permission android:name="com.google.android.providers.gsf.permission.READ_GSERVICES" />
+37-->[com.google.android.recaptcha:recaptcha:18.6.1] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\1d7714fe10a5b2dc235ec6b6ad546442\transformed\jetified-recaptcha-18.6.1\AndroidManifest.xml:9:5-98
+37-->[com.google.android.recaptcha:recaptcha:18.6.1] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\1d7714fe10a5b2dc235ec6b6ad546442\transformed\jetified-recaptcha-18.6.1\AndroidManifest.xml:9:22-95
+38
+39    <permission
+39-->[androidx.core:core:1.13.1] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\52bc4cd5b96a5ffc4a25abc7db2b94d7\transformed\core-1.13.1\AndroidManifest.xml:22:5-24:47
+40        android:name="com.example.smart_bin.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+40-->[androidx.core:core:1.13.1] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\52bc4cd5b96a5ffc4a25abc7db2b94d7\transformed\core-1.13.1\AndroidManifest.xml:23:9-81
+41        android:protectionLevel="signature" />
+41-->[androidx.core:core:1.13.1] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\52bc4cd5b96a5ffc4a25abc7db2b94d7\transformed\core-1.13.1\AndroidManifest.xml:24:9-44
+42
+43    <uses-permission android:name="com.example.smart_bin.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+43-->[androidx.core:core:1.13.1] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\52bc4cd5b96a5ffc4a25abc7db2b94d7\transformed\core-1.13.1\AndroidManifest.xml:26:5-97
+43-->[androidx.core:core:1.13.1] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\52bc4cd5b96a5ffc4a25abc7db2b94d7\transformed\core-1.13.1\AndroidManifest.xml:26:22-94
+44
+45    <application
+46        android:name="android.app.Application"
+47        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+47-->[androidx.core:core:1.13.1] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\52bc4cd5b96a5ffc4a25abc7db2b94d7\transformed\core-1.13.1\AndroidManifest.xml:28:18-86
+48        android:debuggable="true"
+49        android:extractNativeLibs="false"
+50        android:icon="@mipmap/ic_launcher"
+51        android:label="smart_bin" >
+52        <activity
+53            android:name="com.example.smart_bin.MainActivity"
+54            android:configChanges="orientation|keyboardHidden|keyboard|screenSize|smallestScreenSize|locale|layoutDirection|fontScale|screenLayout|density|uiMode"
+55            android:exported="true"
+56            android:hardwareAccelerated="true"
+57            android:launchMode="singleTop"
+58            android:taskAffinity=""
+59            android:theme="@style/LaunchTheme"
+60            android:windowSoftInputMode="adjustResize" >
+61            <meta-data
+62                android:name="io.flutter.embedding.android.NormalTheme"
+63                android:resource="@style/NormalTheme" />
+64
+65            <intent-filter>
+66                <action android:name="android.intent.action.MAIN" />
+67
+68                <category android:name="android.intent.category.LAUNCHER" />
+69            </intent-filter>
+70        </activity>
+71
+72        <meta-data
+73            android:name="flutterEmbedding"
+74            android:value="2" />
+75
+76        <service
+76-->[:firebase_analytics] C:\Users\ZBOOK PRO\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_analytics-11.6.0\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:12:9-16:19
+77            android:name="com.google.firebase.components.ComponentDiscoveryService"
+77-->[:firebase_analytics] C:\Users\ZBOOK PRO\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_analytics-11.6.0\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:12:18-89
+78            android:directBootAware="true"
+78-->[com.google.firebase:firebase-common:21.0.0] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\9b0c6b44787ae2b078ff7d5588d0b9be\transformed\jetified-firebase-common-21.0.0\AndroidManifest.xml:32:13-43
+79            android:exported="false" >
+79-->[com.google.firebase:firebase-auth:23.2.1] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\babd738d2371ebea291e6138e97eba61\transformed\jetified-firebase-auth-23.2.1\AndroidManifest.xml:68:13-37
+80            <meta-data
+80-->[:firebase_analytics] C:\Users\ZBOOK PRO\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_analytics-11.6.0\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:13:13-15:85
+81                android:name="com.google.firebase.components:io.flutter.plugins.firebase.analytics.FlutterFirebaseAppRegistrar"
+81-->[:firebase_analytics] C:\Users\ZBOOK PRO\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_analytics-11.6.0\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:14:17-128
+82                android:value="com.google.firebase.components.ComponentRegistrar" />
+82-->[:firebase_analytics] C:\Users\ZBOOK PRO\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_analytics-11.6.0\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:15:17-82
+83            <meta-data
+83-->[:cloud_firestore] C:\Users\ZBOOK PRO\AppData\Local\Pub\Cache\hosted\pub.dev\cloud_firestore-5.6.12\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:9:13-11:85
+84                android:name="com.google.firebase.components:io.flutter.plugins.firebase.firestore.FlutterFirebaseFirestoreRegistrar"
+84-->[:cloud_firestore] C:\Users\ZBOOK PRO\AppData\Local\Pub\Cache\hosted\pub.dev\cloud_firestore-5.6.12\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:10:17-134
+85                android:value="com.google.firebase.components.ComponentRegistrar" />
+85-->[:cloud_firestore] C:\Users\ZBOOK PRO\AppData\Local\Pub\Cache\hosted\pub.dev\cloud_firestore-5.6.12\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:11:17-82
+86            <meta-data
+86-->[:firebase_auth] C:\Users\ZBOOK PRO\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_auth-5.7.0\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:9:13-11:85
+87                android:name="com.google.firebase.components:io.flutter.plugins.firebase.auth.FlutterFirebaseAuthRegistrar"
+87-->[:firebase_auth] C:\Users\ZBOOK PRO\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_auth-5.7.0\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:10:17-124
+88                android:value="com.google.firebase.components.ComponentRegistrar" />
+88-->[:firebase_auth] C:\Users\ZBOOK PRO\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_auth-5.7.0\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:11:17-82
+89            <meta-data
+89-->[:firebase_messaging] C:\Users\ZBOOK PRO\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_messaging-15.2.10\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:36:13-38:85
+90                android:name="com.google.firebase.components:io.flutter.plugins.firebase.messaging.FlutterFirebaseAppRegistrar"
+90-->[:firebase_messaging] C:\Users\ZBOOK PRO\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_messaging-15.2.10\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:37:17-128
+91                android:value="com.google.firebase.components.ComponentRegistrar" />
+91-->[:firebase_messaging] C:\Users\ZBOOK PRO\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_messaging-15.2.10\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:38:17-82
+92            <meta-data
+92-->[:firebase_storage] C:\Users\ZBOOK PRO\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_storage-12.4.10\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:9:13-11:85
+93                android:name="com.google.firebase.components:io.flutter.plugins.firebase.storage.FlutterFirebaseAppRegistrar"
+93-->[:firebase_storage] C:\Users\ZBOOK PRO\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_storage-12.4.10\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:10:17-126
+94                android:value="com.google.firebase.components.ComponentRegistrar" />
+94-->[:firebase_storage] C:\Users\ZBOOK PRO\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_storage-12.4.10\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:11:17-82
+95            <meta-data
+95-->[:firebase_core] C:\Users\ZBOOK PRO\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_core-3.15.2\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:9:13-11:85
+96                android:name="com.google.firebase.components:io.flutter.plugins.firebase.core.FlutterFirebaseCoreRegistrar"
+96-->[:firebase_core] C:\Users\ZBOOK PRO\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_core-3.15.2\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:10:17-124
+97                android:value="com.google.firebase.components.ComponentRegistrar" />
+97-->[:firebase_core] C:\Users\ZBOOK PRO\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_core-3.15.2\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:11:17-82
+98            <meta-data
+98-->[com.google.firebase:firebase-auth:23.2.1] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\babd738d2371ebea291e6138e97eba61\transformed\jetified-firebase-auth-23.2.1\AndroidManifest.xml:69:13-71:85
+99                android:name="com.google.firebase.components:com.google.firebase.auth.FirebaseAuthRegistrar"
+99-->[com.google.firebase:firebase-auth:23.2.1] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\babd738d2371ebea291e6138e97eba61\transformed\jetified-firebase-auth-23.2.1\AndroidManifest.xml:70:17-109
+100                android:value="com.google.firebase.components.ComponentRegistrar" />
+100-->[com.google.firebase:firebase-auth:23.2.1] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\babd738d2371ebea291e6138e97eba61\transformed\jetified-firebase-auth-23.2.1\AndroidManifest.xml:71:17-82
+101            <meta-data
+101-->[com.google.firebase:firebase-firestore:25.1.4] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\bae1fdac14ce7da66d2efdb593e7cf77\transformed\jetified-firebase-firestore-25.1.4\AndroidManifest.xml:17:13-19:85
+102                android:name="com.google.firebase.components:com.google.firebase.firestore.FirebaseFirestoreKtxRegistrar"
+102-->[com.google.firebase:firebase-firestore:25.1.4] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\bae1fdac14ce7da66d2efdb593e7cf77\transformed\jetified-firebase-firestore-25.1.4\AndroidManifest.xml:18:17-122
+103                android:value="com.google.firebase.components.ComponentRegistrar" />
+103-->[com.google.firebase:firebase-firestore:25.1.4] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\bae1fdac14ce7da66d2efdb593e7cf77\transformed\jetified-firebase-firestore-25.1.4\AndroidManifest.xml:19:17-82
+104            <meta-data
+104-->[com.google.firebase:firebase-firestore:25.1.4] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\bae1fdac14ce7da66d2efdb593e7cf77\transformed\jetified-firebase-firestore-25.1.4\AndroidManifest.xml:20:13-22:85
+105                android:name="com.google.firebase.components:com.google.firebase.firestore.FirestoreRegistrar"
+105-->[com.google.firebase:firebase-firestore:25.1.4] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\bae1fdac14ce7da66d2efdb593e7cf77\transformed\jetified-firebase-firestore-25.1.4\AndroidManifest.xml:21:17-111
+106                android:value="com.google.firebase.components.ComponentRegistrar" />
+106-->[com.google.firebase:firebase-firestore:25.1.4] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\bae1fdac14ce7da66d2efdb593e7cf77\transformed\jetified-firebase-firestore-25.1.4\AndroidManifest.xml:22:17-82
+107            <meta-data
+107-->[com.google.firebase:firebase-messaging:24.1.2] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\6e0fc76907018d19f4d945ded4c0c324\transformed\jetified-firebase-messaging-24.1.2\AndroidManifest.xml:57:13-59:85
+108                android:name="com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingKtxRegistrar"
+108-->[com.google.firebase:firebase-messaging:24.1.2] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\6e0fc76907018d19f4d945ded4c0c324\transformed\jetified-firebase-messaging-24.1.2\AndroidManifest.xml:58:17-122
+109                android:value="com.google.firebase.components.ComponentRegistrar" />
+109-->[com.google.firebase:firebase-messaging:24.1.2] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\6e0fc76907018d19f4d945ded4c0c324\transformed\jetified-firebase-messaging-24.1.2\AndroidManifest.xml:59:17-82
+110            <meta-data
+110-->[com.google.firebase:firebase-messaging:24.1.2] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\6e0fc76907018d19f4d945ded4c0c324\transformed\jetified-firebase-messaging-24.1.2\AndroidManifest.xml:60:13-62:85
+111                android:name="com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingRegistrar"
+111-->[com.google.firebase:firebase-messaging:24.1.2] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\6e0fc76907018d19f4d945ded4c0c324\transformed\jetified-firebase-messaging-24.1.2\AndroidManifest.xml:61:17-119
+112                android:value="com.google.firebase.components.ComponentRegistrar" />
+112-->[com.google.firebase:firebase-messaging:24.1.2] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\6e0fc76907018d19f4d945ded4c0c324\transformed\jetified-firebase-messaging-24.1.2\AndroidManifest.xml:62:17-82
+113            <meta-data
+113-->[com.google.firebase:firebase-storage:21.0.2] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\95f406239368c31b55cc56294fc04def\transformed\jetified-firebase-storage-21.0.2\AndroidManifest.xml:30:13-32:85
+114                android:name="com.google.firebase.components:com.google.firebase.storage.FirebaseStorageKtxRegistrar"
+114-->[com.google.firebase:firebase-storage:21.0.2] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\95f406239368c31b55cc56294fc04def\transformed\jetified-firebase-storage-21.0.2\AndroidManifest.xml:31:17-118
+115                android:value="com.google.firebase.components.ComponentRegistrar" />
+115-->[com.google.firebase:firebase-storage:21.0.2] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\95f406239368c31b55cc56294fc04def\transformed\jetified-firebase-storage-21.0.2\AndroidManifest.xml:32:17-82
+116            <meta-data
+116-->[com.google.firebase:firebase-storage:21.0.2] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\95f406239368c31b55cc56294fc04def\transformed\jetified-firebase-storage-21.0.2\AndroidManifest.xml:33:13-35:85
+117                android:name="com.google.firebase.components:com.google.firebase.storage.StorageRegistrar"
+117-->[com.google.firebase:firebase-storage:21.0.2] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\95f406239368c31b55cc56294fc04def\transformed\jetified-firebase-storage-21.0.2\AndroidManifest.xml:34:17-107
+118                android:value="com.google.firebase.components.ComponentRegistrar" />
+118-->[com.google.firebase:firebase-storage:21.0.2] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\95f406239368c31b55cc56294fc04def\transformed\jetified-firebase-storage-21.0.2\AndroidManifest.xml:35:17-82
+119            <meta-data
+119-->[com.google.android.gms:play-services-measurement-api:22.5.0] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\3b1831369336e20f0e6f87b4de5aed3d\transformed\jetified-play-services-measurement-api-22.5.0\AndroidManifest.xml:33:13-35:85
+120                android:name="com.google.firebase.components:com.google.firebase.analytics.connector.internal.AnalyticsConnectorRegistrar"
+120-->[com.google.android.gms:play-services-measurement-api:22.5.0] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\3b1831369336e20f0e6f87b4de5aed3d\transformed\jetified-play-services-measurement-api-22.5.0\AndroidManifest.xml:34:17-139
+121                android:value="com.google.firebase.components.ComponentRegistrar" />
+121-->[com.google.android.gms:play-services-measurement-api:22.5.0] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\3b1831369336e20f0e6f87b4de5aed3d\transformed\jetified-play-services-measurement-api-22.5.0\AndroidManifest.xml:35:17-82
+122            <meta-data
+122-->[com.google.firebase:firebase-installations:18.0.0] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\4c2ba22bfed166b8fab8e4a559ada06e\transformed\jetified-firebase-installations-18.0.0\AndroidManifest.xml:15:13-17:85
+123                android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsKtxRegistrar"
+123-->[com.google.firebase:firebase-installations:18.0.0] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\4c2ba22bfed166b8fab8e4a559ada06e\transformed\jetified-firebase-installations-18.0.0\AndroidManifest.xml:16:17-130
+124                android:value="com.google.firebase.components.ComponentRegistrar" />
+124-->[com.google.firebase:firebase-installations:18.0.0] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\4c2ba22bfed166b8fab8e4a559ada06e\transformed\jetified-firebase-installations-18.0.0\AndroidManifest.xml:17:17-82
+125            <meta-data
+125-->[com.google.firebase:firebase-installations:18.0.0] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\4c2ba22bfed166b8fab8e4a559ada06e\transformed\jetified-firebase-installations-18.0.0\AndroidManifest.xml:18:13-20:85
+126                android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsRegistrar"
+126-->[com.google.firebase:firebase-installations:18.0.0] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\4c2ba22bfed166b8fab8e4a559ada06e\transformed\jetified-firebase-installations-18.0.0\AndroidManifest.xml:19:17-127
+127                android:value="com.google.firebase.components.ComponentRegistrar" />
+127-->[com.google.firebase:firebase-installations:18.0.0] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\4c2ba22bfed166b8fab8e4a559ada06e\transformed\jetified-firebase-installations-18.0.0\AndroidManifest.xml:20:17-82
+128            <meta-data
+128-->[com.google.firebase:firebase-appcheck:18.0.0] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\7d7ba7821c3430671697f98b5d35c744\transformed\jetified-firebase-appcheck-18.0.0\AndroidManifest.xml:25:13-27:85
+129                android:name="com.google.firebase.components:com.google.firebase.appcheck.FirebaseAppCheckKtxRegistrar"
+129-->[com.google.firebase:firebase-appcheck:18.0.0] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\7d7ba7821c3430671697f98b5d35c744\transformed\jetified-firebase-appcheck-18.0.0\AndroidManifest.xml:26:17-120
+130                android:value="com.google.firebase.components.ComponentRegistrar" />
+130-->[com.google.firebase:firebase-appcheck:18.0.0] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\7d7ba7821c3430671697f98b5d35c744\transformed\jetified-firebase-appcheck-18.0.0\AndroidManifest.xml:27:17-82
+131            <meta-data
+131-->[com.google.firebase:firebase-appcheck:18.0.0] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\7d7ba7821c3430671697f98b5d35c744\transformed\jetified-firebase-appcheck-18.0.0\AndroidManifest.xml:28:13-30:85
+132                android:name="com.google.firebase.components:com.google.firebase.appcheck.FirebaseAppCheckRegistrar"
+132-->[com.google.firebase:firebase-appcheck:18.0.0] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\7d7ba7821c3430671697f98b5d35c744\transformed\jetified-firebase-appcheck-18.0.0\AndroidManifest.xml:29:17-117
+133                android:value="com.google.firebase.components.ComponentRegistrar" />
+133-->[com.google.firebase:firebase-appcheck:18.0.0] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\7d7ba7821c3430671697f98b5d35c744\transformed\jetified-firebase-appcheck-18.0.0\AndroidManifest.xml:30:17-82
+134            <meta-data
+134-->[com.google.firebase:firebase-common-ktx:21.0.0] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\27198884ed3af17b1d49a2f4da0ef013\transformed\jetified-firebase-common-ktx-21.0.0\AndroidManifest.xml:12:13-14:85
+135                android:name="com.google.firebase.components:com.google.firebase.ktx.FirebaseCommonLegacyRegistrar"
+135-->[com.google.firebase:firebase-common-ktx:21.0.0] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\27198884ed3af17b1d49a2f4da0ef013\transformed\jetified-firebase-common-ktx-21.0.0\AndroidManifest.xml:13:17-116
+136                android:value="com.google.firebase.components.ComponentRegistrar" />
+136-->[com.google.firebase:firebase-common-ktx:21.0.0] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\27198884ed3af17b1d49a2f4da0ef013\transformed\jetified-firebase-common-ktx-21.0.0\AndroidManifest.xml:14:17-82
+137            <meta-data
+137-->[com.google.firebase:firebase-common:21.0.0] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\9b0c6b44787ae2b078ff7d5588d0b9be\transformed\jetified-firebase-common-21.0.0\AndroidManifest.xml:35:13-37:85
+138                android:name="com.google.firebase.components:com.google.firebase.FirebaseCommonKtxRegistrar"
+138-->[com.google.firebase:firebase-common:21.0.0] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\9b0c6b44787ae2b078ff7d5588d0b9be\transformed\jetified-firebase-common-21.0.0\AndroidManifest.xml:36:17-109
+139                android:value="com.google.firebase.components.ComponentRegistrar" />
+139-->[com.google.firebase:firebase-common:21.0.0] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\9b0c6b44787ae2b078ff7d5588d0b9be\transformed\jetified-firebase-common-21.0.0\AndroidManifest.xml:37:17-82
+140            <meta-data
+140-->[com.google.firebase:firebase-datatransport:18.2.0] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\0ee37fc48ef6620f3f425d5834d569a3\transformed\jetified-firebase-datatransport-18.2.0\AndroidManifest.xml:25:13-27:85
+141                android:name="com.google.firebase.components:com.google.firebase.datatransport.TransportRegistrar"
+141-->[com.google.firebase:firebase-datatransport:18.2.0] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\0ee37fc48ef6620f3f425d5834d569a3\transformed\jetified-firebase-datatransport-18.2.0\AndroidManifest.xml:26:17-115
+142                android:value="com.google.firebase.components.ComponentRegistrar" />
+142-->[com.google.firebase:firebase-datatransport:18.2.0] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\0ee37fc48ef6620f3f425d5834d569a3\transformed\jetified-firebase-datatransport-18.2.0\AndroidManifest.xml:27:17-82
+143        </service>
+144
+145        <provider
+145-->[:image_picker_android] C:\Users\ZBOOK PRO\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker_android-0.8.13+8\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:9:9-17:20
+146            android:name="io.flutter.plugins.imagepicker.ImagePickerFileProvider"
+146-->[:image_picker_android] C:\Users\ZBOOK PRO\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker_android-0.8.13+8\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:10:13-82
+147            android:authorities="com.example.smart_bin.flutter.image_provider"
+147-->[:image_picker_android] C:\Users\ZBOOK PRO\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker_android-0.8.13+8\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:11:13-74
+148            android:exported="false"
+148-->[:image_picker_android] C:\Users\ZBOOK PRO\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker_android-0.8.13+8\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:12:13-37
+149            android:grantUriPermissions="true" >
+149-->[:image_picker_android] C:\Users\ZBOOK PRO\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker_android-0.8.13+8\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:13:13-47
+150            <meta-data
+150-->[:image_picker_android] C:\Users\ZBOOK PRO\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker_android-0.8.13+8\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:14:13-16:75
+151                android:name="android.support.FILE_PROVIDER_PATHS"
+151-->[:image_picker_android] C:\Users\ZBOOK PRO\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker_android-0.8.13+8\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:15:17-67
+152                android:resource="@xml/flutter_image_picker_file_paths" />
+152-->[:image_picker_android] C:\Users\ZBOOK PRO\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker_android-0.8.13+8\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:16:17-72
+153        </provider> <!-- Trigger Google Play services to install the backported photo picker module. -->
+154        <service
+154-->[:image_picker_android] C:\Users\ZBOOK PRO\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker_android-0.8.13+8\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:19:9-31:19
+155            android:name="com.google.android.gms.metadata.ModuleDependencies"
+155-->[:image_picker_android] C:\Users\ZBOOK PRO\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker_android-0.8.13+8\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:20:13-78
+156            android:enabled="false"
+156-->[:image_picker_android] C:\Users\ZBOOK PRO\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker_android-0.8.13+8\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:21:13-36
+157            android:exported="false" >
+157-->[:image_picker_android] C:\Users\ZBOOK PRO\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker_android-0.8.13+8\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:22:13-37
+158            <intent-filter>
+158-->[:image_picker_android] C:\Users\ZBOOK PRO\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker_android-0.8.13+8\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:24:13-26:29
+159                <action android:name="com.google.android.gms.metadata.MODULE_DEPENDENCIES" />
+159-->[:image_picker_android] C:\Users\ZBOOK PRO\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker_android-0.8.13+8\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:25:17-94
+159-->[:image_picker_android] C:\Users\ZBOOK PRO\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker_android-0.8.13+8\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:25:25-91
+160            </intent-filter>
+161
+162            <meta-data
+162-->[:image_picker_android] C:\Users\ZBOOK PRO\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker_android-0.8.13+8\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:28:13-30:36
+163                android:name="photopicker_activity:0:required"
+163-->[:image_picker_android] C:\Users\ZBOOK PRO\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker_android-0.8.13+8\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:29:17-63
+164                android:value="" />
+164-->[:image_picker_android] C:\Users\ZBOOK PRO\AppData\Local\Pub\Cache\hosted\pub.dev\image_picker_android-0.8.13+8\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:30:17-33
+165        </service>
+166        <service
+166-->[:firebase_messaging] C:\Users\ZBOOK PRO\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_messaging-15.2.10\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:14:9-17:72
+167            android:name="io.flutter.plugins.firebase.messaging.FlutterFirebaseMessagingBackgroundService"
+167-->[:firebase_messaging] C:\Users\ZBOOK PRO\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_messaging-15.2.10\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:15:13-107
+168            android:exported="false"
+168-->[:firebase_messaging] C:\Users\ZBOOK PRO\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_messaging-15.2.10\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:16:13-37
+169            android:permission="android.permission.BIND_JOB_SERVICE" />
+169-->[:firebase_messaging] C:\Users\ZBOOK PRO\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_messaging-15.2.10\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:17:13-69
+170        <service
+170-->[:firebase_messaging] C:\Users\ZBOOK PRO\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_messaging-15.2.10\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:18:9-24:19
+171            android:name="io.flutter.plugins.firebase.messaging.FlutterFirebaseMessagingService"
+171-->[:firebase_messaging] C:\Users\ZBOOK PRO\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_messaging-15.2.10\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:19:13-97
+172            android:exported="false" >
+172-->[:firebase_messaging] C:\Users\ZBOOK PRO\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_messaging-15.2.10\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:20:13-37
+173            <intent-filter>
+173-->[:firebase_messaging] C:\Users\ZBOOK PRO\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_messaging-15.2.10\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:21:13-23:29
+174                <action android:name="com.google.firebase.MESSAGING_EVENT" />
+174-->[:firebase_messaging] C:\Users\ZBOOK PRO\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_messaging-15.2.10\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:22:17-78
+174-->[:firebase_messaging] C:\Users\ZBOOK PRO\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_messaging-15.2.10\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:22:25-75
+175            </intent-filter>
+176        </service>
+177
+178        <receiver
+178-->[:firebase_messaging] C:\Users\ZBOOK PRO\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_messaging-15.2.10\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:26:9-33:20
+179            android:name="io.flutter.plugins.firebase.messaging.FlutterFirebaseMessagingReceiver"
+179-->[:firebase_messaging] C:\Users\ZBOOK PRO\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_messaging-15.2.10\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:27:13-98
+180            android:exported="true"
+180-->[:firebase_messaging] C:\Users\ZBOOK PRO\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_messaging-15.2.10\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:28:13-36
+181            android:permission="com.google.android.c2dm.permission.SEND" >
+181-->[:firebase_messaging] C:\Users\ZBOOK PRO\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_messaging-15.2.10\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:29:13-73
+182            <intent-filter>
+182-->[:firebase_messaging] C:\Users\ZBOOK PRO\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_messaging-15.2.10\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:30:13-32:29
+183                <action android:name="com.google.android.c2dm.intent.RECEIVE" />
+183-->[:firebase_messaging] C:\Users\ZBOOK PRO\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_messaging-15.2.10\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:31:17-81
+183-->[:firebase_messaging] C:\Users\ZBOOK PRO\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_messaging-15.2.10\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:31:25-78
+184            </intent-filter>
+185        </receiver>
+186
+187        <provider
+187-->[:firebase_messaging] C:\Users\ZBOOK PRO\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_messaging-15.2.10\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:41:9-45:38
+188            android:name="io.flutter.plugins.firebase.messaging.FlutterFirebaseMessagingInitProvider"
+188-->[:firebase_messaging] C:\Users\ZBOOK PRO\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_messaging-15.2.10\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:42:13-102
+189            android:authorities="com.example.smart_bin.flutterfirebasemessaginginitprovider"
+189-->[:firebase_messaging] C:\Users\ZBOOK PRO\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_messaging-15.2.10\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:43:13-88
+190            android:exported="false"
+190-->[:firebase_messaging] C:\Users\ZBOOK PRO\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_messaging-15.2.10\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:44:13-37
+191            android:initOrder="99" />
+191-->[:firebase_messaging] C:\Users\ZBOOK PRO\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_messaging-15.2.10\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:45:13-35
+192
+193        <uses-library
+193-->[androidx.window:window:1.2.0] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\2ab1d000ad26dff794e2315d9cf61c1a\transformed\jetified-window-1.2.0\AndroidManifest.xml:23:9-25:40
+194            android:name="androidx.window.extensions"
+194-->[androidx.window:window:1.2.0] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\2ab1d000ad26dff794e2315d9cf61c1a\transformed\jetified-window-1.2.0\AndroidManifest.xml:24:13-54
+195            android:required="false" />
+195-->[androidx.window:window:1.2.0] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\2ab1d000ad26dff794e2315d9cf61c1a\transformed\jetified-window-1.2.0\AndroidManifest.xml:25:13-37
+196        <uses-library
+196-->[androidx.window:window:1.2.0] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\2ab1d000ad26dff794e2315d9cf61c1a\transformed\jetified-window-1.2.0\AndroidManifest.xml:26:9-28:40
+197            android:name="androidx.window.sidecar"
+197-->[androidx.window:window:1.2.0] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\2ab1d000ad26dff794e2315d9cf61c1a\transformed\jetified-window-1.2.0\AndroidManifest.xml:27:13-51
+198            android:required="false" />
+198-->[androidx.window:window:1.2.0] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\2ab1d000ad26dff794e2315d9cf61c1a\transformed\jetified-window-1.2.0\AndroidManifest.xml:28:13-37
+199
+200        <activity
+200-->[com.google.firebase:firebase-auth:23.2.1] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\babd738d2371ebea291e6138e97eba61\transformed\jetified-firebase-auth-23.2.1\AndroidManifest.xml:29:9-46:20
+201            android:name="com.google.firebase.auth.internal.GenericIdpActivity"
+201-->[com.google.firebase:firebase-auth:23.2.1] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\babd738d2371ebea291e6138e97eba61\transformed\jetified-firebase-auth-23.2.1\AndroidManifest.xml:30:13-80
+202            android:excludeFromRecents="true"
+202-->[com.google.firebase:firebase-auth:23.2.1] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\babd738d2371ebea291e6138e97eba61\transformed\jetified-firebase-auth-23.2.1\AndroidManifest.xml:31:13-46
+203            android:exported="true"
+203-->[com.google.firebase:firebase-auth:23.2.1] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\babd738d2371ebea291e6138e97eba61\transformed\jetified-firebase-auth-23.2.1\AndroidManifest.xml:32:13-36
+204            android:launchMode="singleTask"
+204-->[com.google.firebase:firebase-auth:23.2.1] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\babd738d2371ebea291e6138e97eba61\transformed\jetified-firebase-auth-23.2.1\AndroidManifest.xml:33:13-44
+205            android:theme="@android:style/Theme.Translucent.NoTitleBar" >
+205-->[com.google.firebase:firebase-auth:23.2.1] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\babd738d2371ebea291e6138e97eba61\transformed\jetified-firebase-auth-23.2.1\AndroidManifest.xml:34:13-72
+206            <intent-filter>
+206-->[com.google.firebase:firebase-auth:23.2.1] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\babd738d2371ebea291e6138e97eba61\transformed\jetified-firebase-auth-23.2.1\AndroidManifest.xml:35:13-45:29
+207                <action android:name="android.intent.action.VIEW" />
+207-->[com.google.firebase:firebase-auth:23.2.1] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\babd738d2371ebea291e6138e97eba61\transformed\jetified-firebase-auth-23.2.1\AndroidManifest.xml:36:17-69
+207-->[com.google.firebase:firebase-auth:23.2.1] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\babd738d2371ebea291e6138e97eba61\transformed\jetified-firebase-auth-23.2.1\AndroidManifest.xml:36:25-66
+208
+209                <category android:name="android.intent.category.DEFAULT" />
+209-->[com.google.firebase:firebase-auth:23.2.1] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\babd738d2371ebea291e6138e97eba61\transformed\jetified-firebase-auth-23.2.1\AndroidManifest.xml:38:17-76
+209-->[com.google.firebase:firebase-auth:23.2.1] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\babd738d2371ebea291e6138e97eba61\transformed\jetified-firebase-auth-23.2.1\AndroidManifest.xml:38:27-73
+210                <category android:name="android.intent.category.BROWSABLE" />
+210-->[com.google.firebase:firebase-auth:23.2.1] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\babd738d2371ebea291e6138e97eba61\transformed\jetified-firebase-auth-23.2.1\AndroidManifest.xml:39:17-78
+210-->[com.google.firebase:firebase-auth:23.2.1] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\babd738d2371ebea291e6138e97eba61\transformed\jetified-firebase-auth-23.2.1\AndroidManifest.xml:39:27-75
+211
+212                <data
+212-->D:\smart_bin\android\app\src\main\AndroidManifest.xml:47:13-50
+213                    android:host="firebase.auth"
+214                    android:path="/"
+215                    android:scheme="genericidp" />
+216            </intent-filter>
+217        </activity>
+218        <activity
+218-->[com.google.firebase:firebase-auth:23.2.1] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\babd738d2371ebea291e6138e97eba61\transformed\jetified-firebase-auth-23.2.1\AndroidManifest.xml:47:9-64:20
+219            android:name="com.google.firebase.auth.internal.RecaptchaActivity"
+219-->[com.google.firebase:firebase-auth:23.2.1] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\babd738d2371ebea291e6138e97eba61\transformed\jetified-firebase-auth-23.2.1\AndroidManifest.xml:48:13-79
+220            android:excludeFromRecents="true"
+220-->[com.google.firebase:firebase-auth:23.2.1] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\babd738d2371ebea291e6138e97eba61\transformed\jetified-firebase-auth-23.2.1\AndroidManifest.xml:49:13-46
+221            android:exported="true"
+221-->[com.google.firebase:firebase-auth:23.2.1] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\babd738d2371ebea291e6138e97eba61\transformed\jetified-firebase-auth-23.2.1\AndroidManifest.xml:50:13-36
+222            android:launchMode="singleTask"
+222-->[com.google.firebase:firebase-auth:23.2.1] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\babd738d2371ebea291e6138e97eba61\transformed\jetified-firebase-auth-23.2.1\AndroidManifest.xml:51:13-44
+223            android:theme="@android:style/Theme.Translucent.NoTitleBar" >
+223-->[com.google.firebase:firebase-auth:23.2.1] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\babd738d2371ebea291e6138e97eba61\transformed\jetified-firebase-auth-23.2.1\AndroidManifest.xml:52:13-72
+224            <intent-filter>
+224-->[com.google.firebase:firebase-auth:23.2.1] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\babd738d2371ebea291e6138e97eba61\transformed\jetified-firebase-auth-23.2.1\AndroidManifest.xml:53:13-63:29
+225                <action android:name="android.intent.action.VIEW" />
+225-->[com.google.firebase:firebase-auth:23.2.1] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\babd738d2371ebea291e6138e97eba61\transformed\jetified-firebase-auth-23.2.1\AndroidManifest.xml:36:17-69
+225-->[com.google.firebase:firebase-auth:23.2.1] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\babd738d2371ebea291e6138e97eba61\transformed\jetified-firebase-auth-23.2.1\AndroidManifest.xml:36:25-66
+226
+227                <category android:name="android.intent.category.DEFAULT" />
+227-->[com.google.firebase:firebase-auth:23.2.1] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\babd738d2371ebea291e6138e97eba61\transformed\jetified-firebase-auth-23.2.1\AndroidManifest.xml:38:17-76
+227-->[com.google.firebase:firebase-auth:23.2.1] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\babd738d2371ebea291e6138e97eba61\transformed\jetified-firebase-auth-23.2.1\AndroidManifest.xml:38:27-73
+228                <category android:name="android.intent.category.BROWSABLE" />
+228-->[com.google.firebase:firebase-auth:23.2.1] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\babd738d2371ebea291e6138e97eba61\transformed\jetified-firebase-auth-23.2.1\AndroidManifest.xml:39:17-78
+228-->[com.google.firebase:firebase-auth:23.2.1] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\babd738d2371ebea291e6138e97eba61\transformed\jetified-firebase-auth-23.2.1\AndroidManifest.xml:39:27-75
+229
+230                <data
+230-->D:\smart_bin\android\app\src\main\AndroidManifest.xml:47:13-50
+231                    android:host="firebase.auth"
+232                    android:path="/"
+233                    android:scheme="recaptcha" />
+234            </intent-filter>
+235        </activity>
+236
+237        <receiver
+237-->[com.google.firebase:firebase-messaging:24.1.2] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\6e0fc76907018d19f4d945ded4c0c324\transformed\jetified-firebase-messaging-24.1.2\AndroidManifest.xml:29:9-40:20
+238            android:name="com.google.firebase.iid.FirebaseInstanceIdReceiver"
+238-->[com.google.firebase:firebase-messaging:24.1.2] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\6e0fc76907018d19f4d945ded4c0c324\transformed\jetified-firebase-messaging-24.1.2\AndroidManifest.xml:30:13-78
+239            android:exported="true"
+239-->[com.google.firebase:firebase-messaging:24.1.2] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\6e0fc76907018d19f4d945ded4c0c324\transformed\jetified-firebase-messaging-24.1.2\AndroidManifest.xml:31:13-36
+240            android:permission="com.google.android.c2dm.permission.SEND" >
+240-->[com.google.firebase:firebase-messaging:24.1.2] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\6e0fc76907018d19f4d945ded4c0c324\transformed\jetified-firebase-messaging-24.1.2\AndroidManifest.xml:32:13-73
+241            <intent-filter>
+241-->[:firebase_messaging] C:\Users\ZBOOK PRO\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_messaging-15.2.10\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:30:13-32:29
+242                <action android:name="com.google.android.c2dm.intent.RECEIVE" />
+242-->[:firebase_messaging] C:\Users\ZBOOK PRO\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_messaging-15.2.10\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:31:17-81
+242-->[:firebase_messaging] C:\Users\ZBOOK PRO\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_messaging-15.2.10\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:31:25-78
+243            </intent-filter>
+244
+245            <meta-data
+245-->[com.google.firebase:firebase-messaging:24.1.2] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\6e0fc76907018d19f4d945ded4c0c324\transformed\jetified-firebase-messaging-24.1.2\AndroidManifest.xml:37:13-39:40
+246                android:name="com.google.android.gms.cloudmessaging.FINISHED_AFTER_HANDLED"
+246-->[com.google.firebase:firebase-messaging:24.1.2] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\6e0fc76907018d19f4d945ded4c0c324\transformed\jetified-firebase-messaging-24.1.2\AndroidManifest.xml:38:17-92
+247                android:value="true" />
+247-->[com.google.firebase:firebase-messaging:24.1.2] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\6e0fc76907018d19f4d945ded4c0c324\transformed\jetified-firebase-messaging-24.1.2\AndroidManifest.xml:39:17-37
+248        </receiver>
+249        <!--
+250             FirebaseMessagingService performs security checks at runtime,
+251             but set to not exported to explicitly avoid allowing another app to call it.
+252        -->
+253        <service
+253-->[com.google.firebase:firebase-messaging:24.1.2] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\6e0fc76907018d19f4d945ded4c0c324\transformed\jetified-firebase-messaging-24.1.2\AndroidManifest.xml:46:9-53:19
+254            android:name="com.google.firebase.messaging.FirebaseMessagingService"
+254-->[com.google.firebase:firebase-messaging:24.1.2] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\6e0fc76907018d19f4d945ded4c0c324\transformed\jetified-firebase-messaging-24.1.2\AndroidManifest.xml:47:13-82
+255            android:directBootAware="true"
+255-->[com.google.firebase:firebase-messaging:24.1.2] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\6e0fc76907018d19f4d945ded4c0c324\transformed\jetified-firebase-messaging-24.1.2\AndroidManifest.xml:48:13-43
+256            android:exported="false" >
+256-->[com.google.firebase:firebase-messaging:24.1.2] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\6e0fc76907018d19f4d945ded4c0c324\transformed\jetified-firebase-messaging-24.1.2\AndroidManifest.xml:49:13-37
+257            <intent-filter android:priority="-500" >
+257-->[:firebase_messaging] C:\Users\ZBOOK PRO\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_messaging-15.2.10\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:21:13-23:29
+258                <action android:name="com.google.firebase.MESSAGING_EVENT" />
+258-->[:firebase_messaging] C:\Users\ZBOOK PRO\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_messaging-15.2.10\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:22:17-78
+258-->[:firebase_messaging] C:\Users\ZBOOK PRO\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_messaging-15.2.10\android\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:22:25-75
+259            </intent-filter>
+260        </service>
+261
+262        <provider
+262-->[com.google.firebase:firebase-common:21.0.0] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\9b0c6b44787ae2b078ff7d5588d0b9be\transformed\jetified-firebase-common-21.0.0\AndroidManifest.xml:23:9-28:39
+263            android:name="com.google.firebase.provider.FirebaseInitProvider"
+263-->[com.google.firebase:firebase-common:21.0.0] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\9b0c6b44787ae2b078ff7d5588d0b9be\transformed\jetified-firebase-common-21.0.0\AndroidManifest.xml:24:13-77
+264            android:authorities="com.example.smart_bin.firebaseinitprovider"
+264-->[com.google.firebase:firebase-common:21.0.0] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\9b0c6b44787ae2b078ff7d5588d0b9be\transformed\jetified-firebase-common-21.0.0\AndroidManifest.xml:25:13-72
+265            android:directBootAware="true"
+265-->[com.google.firebase:firebase-common:21.0.0] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\9b0c6b44787ae2b078ff7d5588d0b9be\transformed\jetified-firebase-common-21.0.0\AndroidManifest.xml:26:13-43
+266            android:exported="false"
+266-->[com.google.firebase:firebase-common:21.0.0] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\9b0c6b44787ae2b078ff7d5588d0b9be\transformed\jetified-firebase-common-21.0.0\AndroidManifest.xml:27:13-37
+267            android:initOrder="100" />
+267-->[com.google.firebase:firebase-common:21.0.0] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\9b0c6b44787ae2b078ff7d5588d0b9be\transformed\jetified-firebase-common-21.0.0\AndroidManifest.xml:28:13-36
+268
+269        <receiver
+269-->[com.google.android.gms:play-services-measurement:22.5.0] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\938d535b4e9798add504caf75042e0d1\transformed\jetified-play-services-measurement-22.5.0\AndroidManifest.xml:29:9-33:20
+270            android:name="com.google.android.gms.measurement.AppMeasurementReceiver"
+270-->[com.google.android.gms:play-services-measurement:22.5.0] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\938d535b4e9798add504caf75042e0d1\transformed\jetified-play-services-measurement-22.5.0\AndroidManifest.xml:30:13-85
+271            android:enabled="true"
+271-->[com.google.android.gms:play-services-measurement:22.5.0] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\938d535b4e9798add504caf75042e0d1\transformed\jetified-play-services-measurement-22.5.0\AndroidManifest.xml:31:13-35
+272            android:exported="false" >
+272-->[com.google.android.gms:play-services-measurement:22.5.0] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\938d535b4e9798add504caf75042e0d1\transformed\jetified-play-services-measurement-22.5.0\AndroidManifest.xml:32:13-37
+273        </receiver>
+274
+275        <service
+275-->[com.google.android.gms:play-services-measurement:22.5.0] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\938d535b4e9798add504caf75042e0d1\transformed\jetified-play-services-measurement-22.5.0\AndroidManifest.xml:35:9-38:40
+276            android:name="com.google.android.gms.measurement.AppMeasurementService"
+276-->[com.google.android.gms:play-services-measurement:22.5.0] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\938d535b4e9798add504caf75042e0d1\transformed\jetified-play-services-measurement-22.5.0\AndroidManifest.xml:36:13-84
+277            android:enabled="true"
+277-->[com.google.android.gms:play-services-measurement:22.5.0] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\938d535b4e9798add504caf75042e0d1\transformed\jetified-play-services-measurement-22.5.0\AndroidManifest.xml:37:13-35
+278            android:exported="false" />
+278-->[com.google.android.gms:play-services-measurement:22.5.0] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\938d535b4e9798add504caf75042e0d1\transformed\jetified-play-services-measurement-22.5.0\AndroidManifest.xml:38:13-37
+279        <service
+279-->[com.google.android.gms:play-services-measurement:22.5.0] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\938d535b4e9798add504caf75042e0d1\transformed\jetified-play-services-measurement-22.5.0\AndroidManifest.xml:39:9-43:72
+280            android:name="com.google.android.gms.measurement.AppMeasurementJobService"
+280-->[com.google.android.gms:play-services-measurement:22.5.0] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\938d535b4e9798add504caf75042e0d1\transformed\jetified-play-services-measurement-22.5.0\AndroidManifest.xml:40:13-87
+281            android:enabled="true"
+281-->[com.google.android.gms:play-services-measurement:22.5.0] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\938d535b4e9798add504caf75042e0d1\transformed\jetified-play-services-measurement-22.5.0\AndroidManifest.xml:41:13-35
+282            android:exported="false"
+282-->[com.google.android.gms:play-services-measurement:22.5.0] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\938d535b4e9798add504caf75042e0d1\transformed\jetified-play-services-measurement-22.5.0\AndroidManifest.xml:42:13-37
+283            android:permission="android.permission.BIND_JOB_SERVICE" />
+283-->[com.google.android.gms:play-services-measurement:22.5.0] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\938d535b4e9798add504caf75042e0d1\transformed\jetified-play-services-measurement-22.5.0\AndroidManifest.xml:43:13-69
+284        <service
+284-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\f57eb57f059a995d71f5dc4a93b85ca0\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:24:9-32:19
+285            android:name="androidx.credentials.playservices.CredentialProviderMetadataHolder"
+285-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\f57eb57f059a995d71f5dc4a93b85ca0\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:25:13-94
+286            android:enabled="true"
+286-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\f57eb57f059a995d71f5dc4a93b85ca0\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:26:13-35
+287            android:exported="false" >
+287-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\f57eb57f059a995d71f5dc4a93b85ca0\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:27:13-37
+288            <meta-data
+288-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\f57eb57f059a995d71f5dc4a93b85ca0\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:29:13-31:104
+289                android:name="androidx.credentials.CREDENTIAL_PROVIDER_KEY"
+289-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\f57eb57f059a995d71f5dc4a93b85ca0\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:30:17-76
+290                android:value="androidx.credentials.playservices.CredentialProviderPlayServicesImpl" />
+290-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\f57eb57f059a995d71f5dc4a93b85ca0\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:31:17-101
+291        </service>
+292
+293        <activity
+293-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\f57eb57f059a995d71f5dc4a93b85ca0\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:34:9-41:20
+294            android:name="androidx.credentials.playservices.HiddenActivity"
+294-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\f57eb57f059a995d71f5dc4a93b85ca0\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:35:13-76
+295            android:configChanges="orientation|screenSize|screenLayout|keyboardHidden"
+295-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\f57eb57f059a995d71f5dc4a93b85ca0\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:36:13-87
+296            android:enabled="true"
+296-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\f57eb57f059a995d71f5dc4a93b85ca0\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:37:13-35
+297            android:exported="false"
+297-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\f57eb57f059a995d71f5dc4a93b85ca0\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:38:13-37
+298            android:fitsSystemWindows="true"
+298-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\f57eb57f059a995d71f5dc4a93b85ca0\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:39:13-45
+299            android:theme="@style/Theme.Hidden" >
+299-->[androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\f57eb57f059a995d71f5dc4a93b85ca0\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:40:13-48
+300        </activity>
+301        <activity
+301-->[com.google.android.gms:play-services-auth:20.7.0] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\159184b183ca4ac46c335aa37d22d3cf\transformed\jetified-play-services-auth-20.7.0\AndroidManifest.xml:23:9-27:75
+302            android:name="com.google.android.gms.auth.api.signin.internal.SignInHubActivity"
+302-->[com.google.android.gms:play-services-auth:20.7.0] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\159184b183ca4ac46c335aa37d22d3cf\transformed\jetified-play-services-auth-20.7.0\AndroidManifest.xml:24:13-93
+303            android:excludeFromRecents="true"
+303-->[com.google.android.gms:play-services-auth:20.7.0] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\159184b183ca4ac46c335aa37d22d3cf\transformed\jetified-play-services-auth-20.7.0\AndroidManifest.xml:25:13-46
+304            android:exported="false"
+304-->[com.google.android.gms:play-services-auth:20.7.0] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\159184b183ca4ac46c335aa37d22d3cf\transformed\jetified-play-services-auth-20.7.0\AndroidManifest.xml:26:13-37
+305            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+305-->[com.google.android.gms:play-services-auth:20.7.0] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\159184b183ca4ac46c335aa37d22d3cf\transformed\jetified-play-services-auth-20.7.0\AndroidManifest.xml:27:13-72
+306        <!--
+307            Service handling Google Sign-In user revocation. For apps that do not integrate with
+308            Google Sign-In, this service will never be started.
+309        -->
+310        <service
+310-->[com.google.android.gms:play-services-auth:20.7.0] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\159184b183ca4ac46c335aa37d22d3cf\transformed\jetified-play-services-auth-20.7.0\AndroidManifest.xml:33:9-37:51
+311            android:name="com.google.android.gms.auth.api.signin.RevocationBoundService"
+311-->[com.google.android.gms:play-services-auth:20.7.0] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\159184b183ca4ac46c335aa37d22d3cf\transformed\jetified-play-services-auth-20.7.0\AndroidManifest.xml:34:13-89
+312            android:exported="true"
+312-->[com.google.android.gms:play-services-auth:20.7.0] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\159184b183ca4ac46c335aa37d22d3cf\transformed\jetified-play-services-auth-20.7.0\AndroidManifest.xml:35:13-36
+313            android:permission="com.google.android.gms.auth.api.signin.permission.REVOCATION_NOTIFICATION"
+313-->[com.google.android.gms:play-services-auth:20.7.0] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\159184b183ca4ac46c335aa37d22d3cf\transformed\jetified-play-services-auth-20.7.0\AndroidManifest.xml:36:13-107
+314            android:visibleToInstantApps="true" />
+314-->[com.google.android.gms:play-services-auth:20.7.0] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\159184b183ca4ac46c335aa37d22d3cf\transformed\jetified-play-services-auth-20.7.0\AndroidManifest.xml:37:13-48
+315
+316        <provider
+316-->[androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\b33affb23541a5fa5cdabb73c1ba1849\transformed\jetified-lifecycle-process-2.7.0\AndroidManifest.xml:24:9-32:20
+317            android:name="androidx.startup.InitializationProvider"
+317-->[androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\b33affb23541a5fa5cdabb73c1ba1849\transformed\jetified-lifecycle-process-2.7.0\AndroidManifest.xml:25:13-67
+318            android:authorities="com.example.smart_bin.androidx-startup"
+318-->[androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\b33affb23541a5fa5cdabb73c1ba1849\transformed\jetified-lifecycle-process-2.7.0\AndroidManifest.xml:26:13-68
+319            android:exported="false" >
+319-->[androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\b33affb23541a5fa5cdabb73c1ba1849\transformed\jetified-lifecycle-process-2.7.0\AndroidManifest.xml:27:13-37
+320            <meta-data
+320-->[androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\b33affb23541a5fa5cdabb73c1ba1849\transformed\jetified-lifecycle-process-2.7.0\AndroidManifest.xml:29:13-31:52
+321                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+321-->[androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\b33affb23541a5fa5cdabb73c1ba1849\transformed\jetified-lifecycle-process-2.7.0\AndroidManifest.xml:30:17-78
+322                android:value="androidx.startup" />
+322-->[androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\b33affb23541a5fa5cdabb73c1ba1849\transformed\jetified-lifecycle-process-2.7.0\AndroidManifest.xml:31:17-49
+323            <meta-data
+323-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\94510b264e192998a6153006e3f53c86\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:29:13-31:52
+324                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+324-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\94510b264e192998a6153006e3f53c86\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:30:17-85
+325                android:value="androidx.startup" />
+325-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\94510b264e192998a6153006e3f53c86\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:31:17-49
+326        </provider>
+327
+328        <uses-library
+328-->[androidx.privacysandbox.ads:ads-adservices:1.1.0-beta11] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\bbbc481738cab471befcfd199b61aa8f\transformed\jetified-ads-adservices-1.1.0-beta11\AndroidManifest.xml:23:9-25:40
+329            android:name="android.ext.adservices"
+329-->[androidx.privacysandbox.ads:ads-adservices:1.1.0-beta11] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\bbbc481738cab471befcfd199b61aa8f\transformed\jetified-ads-adservices-1.1.0-beta11\AndroidManifest.xml:24:13-50
+330            android:required="false" />
+330-->[androidx.privacysandbox.ads:ads-adservices:1.1.0-beta11] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\bbbc481738cab471befcfd199b61aa8f\transformed\jetified-ads-adservices-1.1.0-beta11\AndroidManifest.xml:25:13-37
+331
+332        <activity
+332-->[com.google.android.gms:play-services-base:18.5.0] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\991886cf1b45d16e32bbbf960aad85a1\transformed\jetified-play-services-base-18.5.0\AndroidManifest.xml:5:9-173
+333            android:name="com.google.android.gms.common.api.GoogleApiActivity"
+333-->[com.google.android.gms:play-services-base:18.5.0] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\991886cf1b45d16e32bbbf960aad85a1\transformed\jetified-play-services-base-18.5.0\AndroidManifest.xml:5:19-85
+334            android:exported="false"
+334-->[com.google.android.gms:play-services-base:18.5.0] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\991886cf1b45d16e32bbbf960aad85a1\transformed\jetified-play-services-base-18.5.0\AndroidManifest.xml:5:146-170
+335            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+335-->[com.google.android.gms:play-services-base:18.5.0] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\991886cf1b45d16e32bbbf960aad85a1\transformed\jetified-play-services-base-18.5.0\AndroidManifest.xml:5:86-145
+336
+337        <meta-data
+337-->[com.google.android.gms:play-services-basement:18.5.0] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\b1e8ff36921186ad3e72da6724604ef9\transformed\jetified-play-services-basement-18.5.0\AndroidManifest.xml:21:9-23:69
+338            android:name="com.google.android.gms.version"
+338-->[com.google.android.gms:play-services-basement:18.5.0] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\b1e8ff36921186ad3e72da6724604ef9\transformed\jetified-play-services-basement-18.5.0\AndroidManifest.xml:22:13-58
+339            android:value="@integer/google_play_services_version" />
+339-->[com.google.android.gms:play-services-basement:18.5.0] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\b1e8ff36921186ad3e72da6724604ef9\transformed\jetified-play-services-basement-18.5.0\AndroidManifest.xml:23:13-66
+340
+341        <receiver
+341-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\94510b264e192998a6153006e3f53c86\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:34:9-52:20
+342            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+342-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\94510b264e192998a6153006e3f53c86\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:35:13-76
+343            android:directBootAware="false"
+343-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\94510b264e192998a6153006e3f53c86\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:36:13-44
+344            android:enabled="true"
+344-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\94510b264e192998a6153006e3f53c86\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:37:13-35
+345            android:exported="true"
+345-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\94510b264e192998a6153006e3f53c86\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:38:13-36
+346            android:permission="android.permission.DUMP" >
+346-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\94510b264e192998a6153006e3f53c86\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:39:13-57
+347            <intent-filter>
+347-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\94510b264e192998a6153006e3f53c86\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:40:13-42:29
+348                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+348-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\94510b264e192998a6153006e3f53c86\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:41:17-91
+348-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\94510b264e192998a6153006e3f53c86\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:41:25-88
+349            </intent-filter>
+350            <intent-filter>
+350-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\94510b264e192998a6153006e3f53c86\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:43:13-45:29
+351                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+351-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\94510b264e192998a6153006e3f53c86\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:44:17-85
+351-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\94510b264e192998a6153006e3f53c86\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:44:25-82
+352            </intent-filter>
+353            <intent-filter>
+353-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\94510b264e192998a6153006e3f53c86\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:46:13-48:29
+354                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+354-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\94510b264e192998a6153006e3f53c86\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:47:17-88
+354-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\94510b264e192998a6153006e3f53c86\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:47:25-85
+355            </intent-filter>
+356            <intent-filter>
+356-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\94510b264e192998a6153006e3f53c86\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:49:13-51:29
+357                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+357-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\94510b264e192998a6153006e3f53c86\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:50:17-95
+357-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\94510b264e192998a6153006e3f53c86\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:50:25-92
+358            </intent-filter>
+359        </receiver>
+360
+361        <service
+361-->[com.google.android.datatransport:transport-backend-cct:3.1.9] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\66f0c81e21ae4b2dbe93d3cb5bdc32d8\transformed\jetified-transport-backend-cct-3.1.9\AndroidManifest.xml:28:9-34:19
+362            android:name="com.google.android.datatransport.runtime.backends.TransportBackendDiscovery"
+362-->[com.google.android.datatransport:transport-backend-cct:3.1.9] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\66f0c81e21ae4b2dbe93d3cb5bdc32d8\transformed\jetified-transport-backend-cct-3.1.9\AndroidManifest.xml:29:13-103
+363            android:exported="false" >
+363-->[com.google.android.datatransport:transport-backend-cct:3.1.9] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\66f0c81e21ae4b2dbe93d3cb5bdc32d8\transformed\jetified-transport-backend-cct-3.1.9\AndroidManifest.xml:30:13-37
+364            <meta-data
+364-->[com.google.android.datatransport:transport-backend-cct:3.1.9] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\66f0c81e21ae4b2dbe93d3cb5bdc32d8\transformed\jetified-transport-backend-cct-3.1.9\AndroidManifest.xml:31:13-33:39
+365                android:name="backend:com.google.android.datatransport.cct.CctBackendFactory"
+365-->[com.google.android.datatransport:transport-backend-cct:3.1.9] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\66f0c81e21ae4b2dbe93d3cb5bdc32d8\transformed\jetified-transport-backend-cct-3.1.9\AndroidManifest.xml:32:17-94
+366                android:value="cct" />
+366-->[com.google.android.datatransport:transport-backend-cct:3.1.9] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\66f0c81e21ae4b2dbe93d3cb5bdc32d8\transformed\jetified-transport-backend-cct-3.1.9\AndroidManifest.xml:33:17-36
+367        </service>
+368        <service
+368-->[com.google.android.datatransport:transport-runtime:3.1.9] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\a96792f186431cafced816969d85564a\transformed\jetified-transport-runtime-3.1.9\AndroidManifest.xml:26:9-30:19
+369            android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService"
+369-->[com.google.android.datatransport:transport-runtime:3.1.9] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\a96792f186431cafced816969d85564a\transformed\jetified-transport-runtime-3.1.9\AndroidManifest.xml:27:13-117
+370            android:exported="false"
+370-->[com.google.android.datatransport:transport-runtime:3.1.9] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\a96792f186431cafced816969d85564a\transformed\jetified-transport-runtime-3.1.9\AndroidManifest.xml:28:13-37
+371            android:permission="android.permission.BIND_JOB_SERVICE" >
+371-->[com.google.android.datatransport:transport-runtime:3.1.9] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\a96792f186431cafced816969d85564a\transformed\jetified-transport-runtime-3.1.9\AndroidManifest.xml:29:13-69
+372        </service>
+373
+374        <receiver
+374-->[com.google.android.datatransport:transport-runtime:3.1.9] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\a96792f186431cafced816969d85564a\transformed\jetified-transport-runtime-3.1.9\AndroidManifest.xml:32:9-34:40
+375            android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver"
+375-->[com.google.android.datatransport:transport-runtime:3.1.9] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\a96792f186431cafced816969d85564a\transformed\jetified-transport-runtime-3.1.9\AndroidManifest.xml:33:13-132
+376            android:exported="false" /> <!-- The activities will be merged into the manifest of the hosting app. -->
+376-->[com.google.android.datatransport:transport-runtime:3.1.9] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\a96792f186431cafced816969d85564a\transformed\jetified-transport-runtime-3.1.9\AndroidManifest.xml:34:13-37
+377        <activity
+377-->[com.google.android.play:core-common:2.0.3] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\599dbc147e081c7be1a95e6c6be68df7\transformed\jetified-core-common-2.0.3\AndroidManifest.xml:14:9-18:65
+378            android:name="com.google.android.play.core.common.PlayCoreDialogWrapperActivity"
+378-->[com.google.android.play:core-common:2.0.3] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\599dbc147e081c7be1a95e6c6be68df7\transformed\jetified-core-common-2.0.3\AndroidManifest.xml:15:13-93
+379            android:exported="false"
+379-->[com.google.android.play:core-common:2.0.3] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\599dbc147e081c7be1a95e6c6be68df7\transformed\jetified-core-common-2.0.3\AndroidManifest.xml:16:13-37
+380            android:stateNotNeeded="true"
+380-->[com.google.android.play:core-common:2.0.3] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\599dbc147e081c7be1a95e6c6be68df7\transformed\jetified-core-common-2.0.3\AndroidManifest.xml:17:13-42
+381            android:theme="@style/Theme.PlayCore.Transparent" />
+381-->[com.google.android.play:core-common:2.0.3] C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\599dbc147e081c7be1a95e6c6be68df7\transformed\jetified-core-common-2.0.3\AndroidManifest.xml:18:13-62
+382    </application>
+383
+384</manifest>

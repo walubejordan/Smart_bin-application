@@ -1,0 +1,1563 @@
+<libraries>
+  <library
+      name="__local_aars__:D:\smart_bin\android\app\build\intermediates\flutter\release\libs.jar:unspecified@jar"
+      jars="D:\smart_bin\android\app\build\intermediates\flutter\release\libs.jar"
+      resolved="__local_aars__:D:\smart_bin\android\app\build\intermediates\flutter\release\libs.jar:unspecified"/>
+  <library
+      name=":@@:firebase_analytics::release"
+      project=":firebase_analytics"/>
+  <library
+      name=":@@:shared_preferences_android::release"
+      project=":shared_preferences_android"/>
+  <library
+      name=":@@:cloud_firestore::release"
+      project=":cloud_firestore"/>
+  <library
+      name=":@@:firebase_auth::release"
+      project=":firebase_auth"/>
+  <library
+      name=":@@:firebase_messaging::release"
+      project=":firebase_messaging"/>
+  <library
+      name=":@@:firebase_storage::release"
+      project=":firebase_storage"/>
+  <library
+      name=":@@:firebase_core::release"
+      project=":firebase_core"/>
+  <library
+      name=":@@:flutter_plugin_android_lifecycle::release"
+      project=":flutter_plugin_android_lifecycle"/>
+  <library
+      name=":@@:image_picker_android::release"
+      project=":image_picker_android"/>
+  <library
+      name=":@@:path_provider_android::release"
+      project=":path_provider_android"/>
+  <library
+      name="io.flutter:flutter_embedding_release:1.0.0-1e9a811bf8e70466596bcf0ea3a8b5adb5f17f7f@jar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\modules-2\files-2.1\io.flutter\flutter_embedding_release\1.0.0-1e9a811bf8e70466596bcf0ea3a8b5adb5f17f7f\ceef987a93b4789bab4a5fcf36961d7829de3b75\flutter_embedding_release-1.0.0-1e9a811bf8e70466596bcf0ea3a8b5adb5f17f7f.jar"
+      resolved="io.flutter:flutter_embedding_release:1.0.0-1e9a811bf8e70466596bcf0ea3a8b5adb5f17f7f"/>
+  <library
+      name="androidx.fragment:fragment:1.7.1@aar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\79630ff34489a8894dcce0aeb9499351\transformed\fragment-1.7.1\jars\classes.jar"
+      resolved="androidx.fragment:fragment:1.7.1"
+      folder="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\79630ff34489a8894dcce0aeb9499351\transformed\fragment-1.7.1"
+      manifest="AndroidManifest.xml"
+      resFolder="res"
+      assetsFolder="assets"
+      lintJar="lint.jar"
+      publicResources="public.txt"
+      symbolFile="R.txt"
+      externalAnnotations="annotations.zip"
+      proguardRules="proguard.txt"/>
+  <library
+      name="androidx.activity:activity:1.10.1@aar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\9131c75af287a716bf02536cb9bdd587\transformed\jetified-activity-1.10.1\jars\classes.jar"
+      resolved="androidx.activity:activity:1.10.1"
+      folder="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\9131c75af287a716bf02536cb9bdd587\transformed\jetified-activity-1.10.1"
+      manifest="AndroidManifest.xml"
+      resFolder="res"
+      assetsFolder="assets"
+      lintJar="lint.jar"
+      publicResources="public.txt"
+      symbolFile="R.txt"
+      externalAnnotations="annotations.zip"
+      proguardRules="proguard.txt"/>
+  <library
+      name="androidx.loader:loader:1.0.0@aar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\af4676dae650f39452e1203db99a87e8\transformed\loader-1.0.0\jars\classes.jar"
+      resolved="androidx.loader:loader:1.0.0"
+      folder="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\af4676dae650f39452e1203db99a87e8\transformed\loader-1.0.0"
+      manifest="AndroidManifest.xml"
+      resFolder="res"
+      assetsFolder="assets"
+      lintJar="lint.jar"
+      publicResources="public.txt"
+      symbolFile="R.txt"
+      externalAnnotations="annotations.zip"
+      proguardRules="proguard.txt"/>
+  <library
+      name="androidx.lifecycle:lifecycle-livedata-core-ktx:2.7.0@aar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\06bfe217064b7b158506b83df261b4f1\transformed\jetified-lifecycle-livedata-core-ktx-2.7.0\jars\classes.jar"
+      resolved="androidx.lifecycle:lifecycle-livedata-core-ktx:2.7.0"
+      folder="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\06bfe217064b7b158506b83df261b4f1\transformed\jetified-lifecycle-livedata-core-ktx-2.7.0"
+      manifest="AndroidManifest.xml"
+      resFolder="res"
+      assetsFolder="assets"
+      lintJar="lint.jar"
+      publicResources="public.txt"
+      symbolFile="R.txt"
+      externalAnnotations="annotations.zip"
+      proguardRules="proguard.txt"/>
+  <library
+      name="androidx.lifecycle:lifecycle-livedata:2.7.0@aar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\26c8433c5a2bdf26b7903f91bf59fbcf\transformed\lifecycle-livedata-2.7.0\jars\classes.jar"
+      resolved="androidx.lifecycle:lifecycle-livedata:2.7.0"
+      folder="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\26c8433c5a2bdf26b7903f91bf59fbcf\transformed\lifecycle-livedata-2.7.0"
+      manifest="AndroidManifest.xml"
+      resFolder="res"
+      assetsFolder="assets"
+      lintJar="lint.jar"
+      publicResources="public.txt"
+      symbolFile="R.txt"
+      externalAnnotations="annotations.zip"
+      proguardRules="proguard.txt"/>
+  <library
+      name="androidx.lifecycle:lifecycle-viewmodel:2.7.0@aar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\6b50de177179c59c8241763c7c36e756\transformed\lifecycle-viewmodel-2.7.0\jars\classes.jar"
+      resolved="androidx.lifecycle:lifecycle-viewmodel:2.7.0"
+      folder="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\6b50de177179c59c8241763c7c36e756\transformed\lifecycle-viewmodel-2.7.0"
+      manifest="AndroidManifest.xml"
+      resFolder="res"
+      assetsFolder="assets"
+      lintJar="lint.jar"
+      publicResources="public.txt"
+      symbolFile="R.txt"
+      externalAnnotations="annotations.zip"
+      proguardRules="proguard.txt"/>
+  <library
+      name="androidx.lifecycle:lifecycle-livedata-core:2.7.0@aar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\a207a3b1ecce285bddb631109c28ac34\transformed\lifecycle-livedata-core-2.7.0\jars\classes.jar"
+      resolved="androidx.lifecycle:lifecycle-livedata-core:2.7.0"
+      folder="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\a207a3b1ecce285bddb631109c28ac34\transformed\lifecycle-livedata-core-2.7.0"
+      manifest="AndroidManifest.xml"
+      resFolder="res"
+      assetsFolder="assets"
+      lintJar="lint.jar"
+      publicResources="public.txt"
+      symbolFile="R.txt"
+      externalAnnotations="annotations.zip"
+      proguardRules="proguard.txt"/>
+  <library
+      name="androidx.lifecycle:lifecycle-viewmodel-savedstate:2.7.0@aar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\742109bc069d11fea179db07cc1ddd79\transformed\jetified-lifecycle-viewmodel-savedstate-2.7.0\jars\classes.jar"
+      resolved="androidx.lifecycle:lifecycle-viewmodel-savedstate:2.7.0"
+      folder="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\742109bc069d11fea179db07cc1ddd79\transformed\jetified-lifecycle-viewmodel-savedstate-2.7.0"
+      manifest="AndroidManifest.xml"
+      resFolder="res"
+      assetsFolder="assets"
+      lintJar="lint.jar"
+      publicResources="public.txt"
+      symbolFile="R.txt"
+      externalAnnotations="annotations.zip"
+      proguardRules="proguard.txt"/>
+  <library
+      name="androidx.core:core-ktx:1.13.1@aar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\70228d17e31b483765c9f3e1327cd35a\transformed\jetified-core-ktx-1.13.1\jars\classes.jar"
+      resolved="androidx.core:core-ktx:1.13.1"
+      folder="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\70228d17e31b483765c9f3e1327cd35a\transformed\jetified-core-ktx-1.13.1"
+      manifest="AndroidManifest.xml"
+      resFolder="res"
+      assetsFolder="assets"
+      lintJar="lint.jar"
+      publicResources="public.txt"
+      symbolFile="R.txt"
+      externalAnnotations="annotations.zip"
+      proguardRules="proguard.txt"/>
+  <library
+      name="androidx.viewpager:viewpager:1.0.0@aar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\3b25d7fc59b20793075e0c7ad19eb645\transformed\viewpager-1.0.0\jars\classes.jar"
+      resolved="androidx.viewpager:viewpager:1.0.0"
+      folder="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\3b25d7fc59b20793075e0c7ad19eb645\transformed\viewpager-1.0.0"
+      manifest="AndroidManifest.xml"
+      resFolder="res"
+      assetsFolder="assets"
+      lintJar="lint.jar"
+      publicResources="public.txt"
+      symbolFile="R.txt"
+      externalAnnotations="annotations.zip"
+      proguardRules="proguard.txt"/>
+  <library
+      name="androidx.customview:customview:1.1.0@aar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\d739f9f0a1bfc35bc3a55a4b00baceb3\transformed\customview-1.1.0\jars\classes.jar"
+      resolved="androidx.customview:customview:1.1.0"
+      folder="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\d739f9f0a1bfc35bc3a55a4b00baceb3\transformed\customview-1.1.0"
+      manifest="AndroidManifest.xml"
+      resFolder="res"
+      assetsFolder="assets"
+      lintJar="lint.jar"
+      publicResources="public.txt"
+      symbolFile="R.txt"
+      externalAnnotations="annotations.zip"
+      proguardRules="proguard.txt"/>
+  <library
+      name="androidx.core:core:1.13.1@aar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\52bc4cd5b96a5ffc4a25abc7db2b94d7\transformed\core-1.13.1\jars\classes.jar"
+      resolved="androidx.core:core:1.13.1"
+      folder="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\52bc4cd5b96a5ffc4a25abc7db2b94d7\transformed\core-1.13.1"
+      manifest="AndroidManifest.xml"
+      resFolder="res"
+      assetsFolder="assets"
+      lintJar="lint.jar"
+      publicResources="public.txt"
+      symbolFile="R.txt"
+      externalAnnotations="annotations.zip"
+      proguardRules="proguard.txt"/>
+  <library
+      name="androidx.lifecycle:lifecycle-runtime:2.7.0@aar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\82387bc0aaf4291bd2b3d1314780c496\transformed\lifecycle-runtime-2.7.0\jars\classes.jar"
+      resolved="androidx.lifecycle:lifecycle-runtime:2.7.0"
+      folder="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\82387bc0aaf4291bd2b3d1314780c496\transformed\lifecycle-runtime-2.7.0"
+      manifest="AndroidManifest.xml"
+      resFolder="res"
+      assetsFolder="assets"
+      lintJar="lint.jar"
+      publicResources="public.txt"
+      symbolFile="R.txt"
+      externalAnnotations="annotations.zip"
+      proguardRules="proguard.txt"/>
+  <library
+      name="androidx.lifecycle:lifecycle-process:2.7.0@aar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\b33affb23541a5fa5cdabb73c1ba1849\transformed\jetified-lifecycle-process-2.7.0\jars\classes.jar"
+      resolved="androidx.lifecycle:lifecycle-process:2.7.0"
+      folder="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\b33affb23541a5fa5cdabb73c1ba1849\transformed\jetified-lifecycle-process-2.7.0"
+      manifest="AndroidManifest.xml"
+      resFolder="res"
+      assetsFolder="assets"
+      lintJar="lint.jar"
+      publicResources="public.txt"
+      symbolFile="R.txt"
+      externalAnnotations="annotations.zip"
+      proguardRules="proguard.txt"/>
+  <library
+      name="androidx.lifecycle:lifecycle-common-java8:2.7.0@jar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\modules-2\files-2.1\androidx.lifecycle\lifecycle-common-java8\2.7.0\2ad14aed781c4a73ed4dbb421966d408a0a06686\lifecycle-common-java8-2.7.0.jar"
+      resolved="androidx.lifecycle:lifecycle-common-java8:2.7.0"/>
+  <library
+      name="androidx.lifecycle:lifecycle-common:2.7.0@jar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\modules-2\files-2.1\androidx.lifecycle\lifecycle-common\2.7.0\85334205d65cca70ed0109c3acbd29e22a2d9cb1\lifecycle-common-2.7.0.jar"
+      resolved="androidx.lifecycle:lifecycle-common:2.7.0"/>
+  <library
+      name="androidx.window:window:1.2.0@aar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\2ab1d000ad26dff794e2315d9cf61c1a\transformed\jetified-window-1.2.0\jars\classes.jar"
+      resolved="androidx.window:window:1.2.0"
+      folder="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\2ab1d000ad26dff794e2315d9cf61c1a\transformed\jetified-window-1.2.0"
+      manifest="AndroidManifest.xml"
+      resFolder="res"
+      assetsFolder="assets"
+      lintJar="lint.jar"
+      publicResources="public.txt"
+      symbolFile="R.txt"
+      externalAnnotations="annotations.zip"
+      proguardRules="proguard.txt"/>
+  <library
+      name="androidx.window:window-java:1.2.0@aar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\68a055936eb5f00053edf93350e51ec2\transformed\jetified-window-java-1.2.0\jars\classes.jar"
+      resolved="androidx.window:window-java:1.2.0"
+      folder="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\68a055936eb5f00053edf93350e51ec2\transformed\jetified-window-java-1.2.0"
+      manifest="AndroidManifest.xml"
+      resFolder="res"
+      assetsFolder="assets"
+      lintJar="lint.jar"
+      publicResources="public.txt"
+      symbolFile="R.txt"
+      externalAnnotations="annotations.zip"
+      proguardRules="proguard.txt"/>
+  <library
+      name="androidx.annotation:annotation-experimental:1.4.0@aar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\a72dc9fef3cc6c2db54a3742dea02772\transformed\jetified-annotation-experimental-1.4.0\jars\classes.jar"
+      resolved="androidx.annotation:annotation-experimental:1.4.0"
+      folder="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\a72dc9fef3cc6c2db54a3742dea02772\transformed\jetified-annotation-experimental-1.4.0"
+      manifest="AndroidManifest.xml"
+      resFolder="res"
+      assetsFolder="assets"
+      lintJar="lint.jar"
+      publicResources="public.txt"
+      symbolFile="R.txt"
+      externalAnnotations="annotations.zip"
+      proguardRules="proguard.txt"/>
+  <library
+      name="androidx.savedstate:savedstate:1.2.1@aar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\3d946790f57d7b08b9f241a98b6e4822\transformed\jetified-savedstate-1.2.1\jars\classes.jar"
+      resolved="androidx.savedstate:savedstate:1.2.1"
+      folder="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\3d946790f57d7b08b9f241a98b6e4822\transformed\jetified-savedstate-1.2.1"
+      manifest="AndroidManifest.xml"
+      resFolder="res"
+      assetsFolder="assets"
+      lintJar="lint.jar"
+      publicResources="public.txt"
+      symbolFile="R.txt"
+      externalAnnotations="annotations.zip"
+      proguardRules="proguard.txt"/>
+  <library
+      name="androidx.arch.core:core-runtime:2.2.0@aar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\e9fd3553bde0815f00b7be602acd9cb2\transformed\core-runtime-2.2.0\jars\classes.jar"
+      resolved="androidx.arch.core:core-runtime:2.2.0"
+      folder="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\e9fd3553bde0815f00b7be602acd9cb2\transformed\core-runtime-2.2.0"
+      manifest="AndroidManifest.xml"
+      resFolder="res"
+      assetsFolder="assets"
+      lintJar="lint.jar"
+      publicResources="public.txt"
+      symbolFile="R.txt"
+      externalAnnotations="annotations.zip"
+      proguardRules="proguard.txt"/>
+  <library
+      name="androidx.arch.core:core-common:2.2.0@jar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\modules-2\files-2.1\androidx.arch.core\core-common\2.2.0\5e1b8b81dfd5f52c56a8d53b18ca759c19a301f3\core-common-2.2.0.jar"
+      resolved="androidx.arch.core:core-common:2.2.0"/>
+  <library
+      name="androidx.versionedparcelable:versionedparcelable:1.1.1@aar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\c3a035f56ef65274ca9bb37e99d862f4\transformed\versionedparcelable-1.1.1\jars\classes.jar"
+      resolved="androidx.versionedparcelable:versionedparcelable:1.1.1"
+      folder="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\c3a035f56ef65274ca9bb37e99d862f4\transformed\versionedparcelable-1.1.1"
+      manifest="AndroidManifest.xml"
+      resFolder="res"
+      assetsFolder="assets"
+      lintJar="lint.jar"
+      publicResources="public.txt"
+      symbolFile="R.txt"
+      externalAnnotations="annotations.zip"
+      proguardRules="proguard.txt"/>
+  <library
+      name="androidx.collection:collection:1.1.0@jar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\modules-2\files-2.1\androidx.collection\collection\1.1.0\1f27220b47669781457de0d600849a5de0e89909\collection-1.1.0.jar"
+      resolved="androidx.collection:collection:1.1.0"/>
+  <library
+      name="androidx.annotation:annotation-jvm:1.9.1@jar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\modules-2\files-2.1\androidx.annotation\annotation-jvm\1.9.1\b17951747e38bf3986a24431b9ba0d039958aa5f\annotation-jvm-1.9.1.jar"
+      resolved="androidx.annotation:annotation-jvm:1.9.1"/>
+  <library
+      name="androidx.core:core-viewtree:1.0.0@aar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\45cd8afbe3f6ed64c756449a701b79a7\transformed\jetified-core-viewtree-1.0.0\jars\classes.jar"
+      resolved="androidx.core:core-viewtree:1.0.0"
+      folder="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\45cd8afbe3f6ed64c756449a701b79a7\transformed\jetified-core-viewtree-1.0.0"
+      manifest="AndroidManifest.xml"
+      resFolder="res"
+      assetsFolder="assets"
+      lintJar="lint.jar"
+      publicResources="public.txt"
+      symbolFile="R.txt"
+      externalAnnotations="annotations.zip"
+      proguardRules="proguard.txt"/>
+  <library
+      name="org.jetbrains.kotlinx:kotlinx-coroutines-android:1.7.3@jar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\modules-2\files-2.1\org.jetbrains.kotlinx\kotlinx-coroutines-android\1.7.3\38d9cad3a0b03a10453b56577984bdeb48edeed5\kotlinx-coroutines-android-1.7.3.jar"
+      resolved="org.jetbrains.kotlinx:kotlinx-coroutines-android:1.7.3"/>
+  <library
+      name="org.jetbrains.kotlinx:kotlinx-coroutines-core-jvm:1.7.3@jar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\modules-2\files-2.1\org.jetbrains.kotlinx\kotlinx-coroutines-core-jvm\1.7.3\2b09627576f0989a436a00a4a54b55fa5026fb86\kotlinx-coroutines-core-jvm-1.7.3.jar"
+      resolved="org.jetbrains.kotlinx:kotlinx-coroutines-core-jvm:1.7.3"/>
+  <library
+      name="org.jetbrains.kotlin:kotlin-stdlib-jdk8:1.8.22@jar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\modules-2\files-2.1\org.jetbrains.kotlin\kotlin-stdlib-jdk8\1.8.22\b25c86d47d6b962b9cf0f8c3f320c8a10eea3dd1\kotlin-stdlib-jdk8-1.8.22.jar"
+      resolved="org.jetbrains.kotlin:kotlin-stdlib-jdk8:1.8.22"/>
+  <library
+      name="org.jetbrains.kotlin:kotlin-stdlib-jdk7:1.8.22@jar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\modules-2\files-2.1\org.jetbrains.kotlin\kotlin-stdlib-jdk7\1.8.22\4dabb8248310d833bb6a8b516024a91fd3d275c\kotlin-stdlib-jdk7-1.8.22.jar"
+      resolved="org.jetbrains.kotlin:kotlin-stdlib-jdk7:1.8.22"/>
+  <library
+      name="org.jetbrains.kotlin:kotlin-stdlib:2.1.0@jar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\modules-2\files-2.1\org.jetbrains.kotlin\kotlin-stdlib\2.1.0\85f8b81009cda5890e54ba67d64b5e599c645020\kotlin-stdlib-2.1.0.jar"
+      resolved="org.jetbrains.kotlin:kotlin-stdlib:2.1.0"/>
+  <library
+      name="io.flutter:armeabi_v7a_release:1.0.0-1e9a811bf8e70466596bcf0ea3a8b5adb5f17f7f@jar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\modules-2\files-2.1\io.flutter\armeabi_v7a_release\1.0.0-1e9a811bf8e70466596bcf0ea3a8b5adb5f17f7f\21ea4a26a76f15ade9acad1b6f7f284e17b0204f\armeabi_v7a_release-1.0.0-1e9a811bf8e70466596bcf0ea3a8b5adb5f17f7f.jar"
+      resolved="io.flutter:armeabi_v7a_release:1.0.0-1e9a811bf8e70466596bcf0ea3a8b5adb5f17f7f"/>
+  <library
+      name="io.flutter:arm64_v8a_release:1.0.0-1e9a811bf8e70466596bcf0ea3a8b5adb5f17f7f@jar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\modules-2\files-2.1\io.flutter\arm64_v8a_release\1.0.0-1e9a811bf8e70466596bcf0ea3a8b5adb5f17f7f\da234a41162539a42031fb3662fa83318564fa84\arm64_v8a_release-1.0.0-1e9a811bf8e70466596bcf0ea3a8b5adb5f17f7f.jar"
+      resolved="io.flutter:arm64_v8a_release:1.0.0-1e9a811bf8e70466596bcf0ea3a8b5adb5f17f7f"/>
+  <library
+      name="io.flutter:x86_64_release:1.0.0-1e9a811bf8e70466596bcf0ea3a8b5adb5f17f7f@jar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\modules-2\files-2.1\io.flutter\x86_64_release\1.0.0-1e9a811bf8e70466596bcf0ea3a8b5adb5f17f7f\9f32e1f571f730d3b16168a71b35742de3fc4e1a\x86_64_release-1.0.0-1e9a811bf8e70466596bcf0ea3a8b5adb5f17f7f.jar"
+      resolved="io.flutter:x86_64_release:1.0.0-1e9a811bf8e70466596bcf0ea3a8b5adb5f17f7f"/>
+  <library
+      name="org.jetbrains:annotations:23.0.0@jar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\modules-2\files-2.1\org.jetbrains\annotations\23.0.0\8cc20c07506ec18e0834947b84a864bfc094484e\annotations-23.0.0.jar"
+      resolved="org.jetbrains:annotations:23.0.0"/>
+  <library
+      name="androidx.startup:startup-runtime:1.1.1@aar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\43043dc6d24b4d89414e297c0841765d\transformed\jetified-startup-runtime-1.1.1\jars\classes.jar"
+      resolved="androidx.startup:startup-runtime:1.1.1"
+      folder="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\43043dc6d24b4d89414e297c0841765d\transformed\jetified-startup-runtime-1.1.1"
+      manifest="AndroidManifest.xml"
+      resFolder="res"
+      assetsFolder="assets"
+      lintJar="lint.jar"
+      publicResources="public.txt"
+      symbolFile="R.txt"
+      externalAnnotations="annotations.zip"
+      proguardRules="proguard.txt"/>
+  <library
+      name="androidx.tracing:tracing:1.2.0@aar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\e44aac905f44d717748d9296470475ff\transformed\jetified-tracing-1.2.0\jars\classes.jar"
+      resolved="androidx.tracing:tracing:1.2.0"
+      folder="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\e44aac905f44d717748d9296470475ff\transformed\jetified-tracing-1.2.0"
+      manifest="AndroidManifest.xml"
+      resFolder="res"
+      assetsFolder="assets"
+      lintJar="lint.jar"
+      publicResources="public.txt"
+      symbolFile="R.txt"
+      externalAnnotations="annotations.zip"
+      proguardRules="proguard.txt"/>
+  <library
+      name="com.getkeepsafe.relinker:relinker:1.4.5@aar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\043f3cb6fdea1389871ab0faa9deaea7\transformed\jetified-relinker-1.4.5\jars\classes.jar"
+      resolved="com.getkeepsafe.relinker:relinker:1.4.5"
+      folder="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\043f3cb6fdea1389871ab0faa9deaea7\transformed\jetified-relinker-1.4.5"
+      manifest="AndroidManifest.xml"
+      resFolder="res"
+      assetsFolder="assets"
+      lintJar="lint.jar"
+      publicResources="public.txt"
+      symbolFile="R.txt"
+      externalAnnotations="annotations.zip"
+      proguardRules="proguard.txt"/>
+  <library
+      name="androidx.preference:preference:1.2.1@aar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\bab7b2a8603ec8c9ddacc62fa0eaadd9\transformed\preference-1.2.1\jars\classes.jar"
+      resolved="androidx.preference:preference:1.2.1"
+      folder="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\bab7b2a8603ec8c9ddacc62fa0eaadd9\transformed\preference-1.2.1"
+      manifest="AndroidManifest.xml"
+      resFolder="res"
+      assetsFolder="assets"
+      lintJar="lint.jar"
+      publicResources="public.txt"
+      symbolFile="R.txt"
+      externalAnnotations="annotations.zip"
+      proguardRules="proguard.txt"/>
+  <library
+      name="androidx.recyclerview:recyclerview:1.0.0@aar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\6024cd516c9308a0ac889a8a8e1c7ab5\transformed\recyclerview-1.0.0\jars\classes.jar"
+      resolved="androidx.recyclerview:recyclerview:1.0.0"
+      folder="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\6024cd516c9308a0ac889a8a8e1c7ab5\transformed\recyclerview-1.0.0"
+      manifest="AndroidManifest.xml"
+      resFolder="res"
+      assetsFolder="assets"
+      lintJar="lint.jar"
+      publicResources="public.txt"
+      symbolFile="R.txt"
+      externalAnnotations="annotations.zip"
+      proguardRules="proguard.txt"/>
+  <library
+      name="androidx.legacy:legacy-support-core-ui:1.0.0@aar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\8f82b06e1623a0b30f3fc5bfb9bbf55f\transformed\legacy-support-core-ui-1.0.0\jars\classes.jar"
+      resolved="androidx.legacy:legacy-support-core-ui:1.0.0"
+      folder="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\8f82b06e1623a0b30f3fc5bfb9bbf55f\transformed\legacy-support-core-ui-1.0.0"
+      manifest="AndroidManifest.xml"
+      resFolder="res"
+      assetsFolder="assets"
+      lintJar="lint.jar"
+      publicResources="public.txt"
+      symbolFile="R.txt"
+      externalAnnotations="annotations.zip"
+      proguardRules="proguard.txt"/>
+  <library
+      name="androidx.slidingpanelayout:slidingpanelayout:1.2.0@aar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\f1f1e6498fc0ac604475421e0dac7d7f\transformed\slidingpanelayout-1.2.0\jars\classes.jar"
+      resolved="androidx.slidingpanelayout:slidingpanelayout:1.2.0"
+      folder="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\f1f1e6498fc0ac604475421e0dac7d7f\transformed\slidingpanelayout-1.2.0"
+      manifest="AndroidManifest.xml"
+      resFolder="res"
+      assetsFolder="assets"
+      lintJar="lint.jar"
+      publicResources="public.txt"
+      symbolFile="R.txt"
+      externalAnnotations="annotations.zip"
+      proguardRules="proguard.txt"/>
+  <library
+      name="com.google.firebase:firebase-auth:23.2.1@aar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\babd738d2371ebea291e6138e97eba61\transformed\jetified-firebase-auth-23.2.1\jars\classes.jar"
+      resolved="com.google.firebase:firebase-auth:23.2.1"
+      folder="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\babd738d2371ebea291e6138e97eba61\transformed\jetified-firebase-auth-23.2.1"
+      manifest="AndroidManifest.xml"
+      resFolder="res"
+      assetsFolder="assets"
+      lintJar="lint.jar"
+      publicResources="public.txt"
+      symbolFile="R.txt"
+      externalAnnotations="annotations.zip"
+      proguardRules="proguard.txt"/>
+  <library
+      name="androidx.appcompat:appcompat:1.1.0@aar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\25fd6b04ef7d2817410dc960e7b6aad8\transformed\appcompat-1.1.0\jars\classes.jar"
+      resolved="androidx.appcompat:appcompat:1.1.0"
+      folder="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\25fd6b04ef7d2817410dc960e7b6aad8\transformed\appcompat-1.1.0"
+      manifest="AndroidManifest.xml"
+      resFolder="res"
+      assetsFolder="assets"
+      lintJar="lint.jar"
+      publicResources="public.txt"
+      symbolFile="R.txt"
+      externalAnnotations="annotations.zip"
+      proguardRules="proguard.txt"/>
+  <library
+      name="androidx.fragment:fragment-ktx:1.7.1@aar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\b349cf3192adfee984974888ed17104e\transformed\jetified-fragment-ktx-1.7.1\jars\classes.jar"
+      resolved="androidx.fragment:fragment-ktx:1.7.1"
+      folder="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\b349cf3192adfee984974888ed17104e\transformed\jetified-fragment-ktx-1.7.1"
+      manifest="AndroidManifest.xml"
+      resFolder="res"
+      assetsFolder="assets"
+      lintJar="lint.jar"
+      publicResources="public.txt"
+      symbolFile="R.txt"
+      externalAnnotations="annotations.zip"
+      proguardRules="proguard.txt"/>
+  <library
+      name="com.google.firebase:firebase-firestore:25.1.4@aar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\bae1fdac14ce7da66d2efdb593e7cf77\transformed\jetified-firebase-firestore-25.1.4\jars\classes.jar"
+      resolved="com.google.firebase:firebase-firestore:25.1.4"
+      folder="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\bae1fdac14ce7da66d2efdb593e7cf77\transformed\jetified-firebase-firestore-25.1.4"
+      manifest="AndroidManifest.xml"
+      resFolder="res"
+      assetsFolder="assets"
+      lintJar="lint.jar"
+      publicResources="public.txt"
+      symbolFile="R.txt"
+      externalAnnotations="annotations.zip"
+      proguardRules="proguard.txt"/>
+  <library
+      name="com.google.firebase:firebase-messaging:24.1.2@aar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\6e0fc76907018d19f4d945ded4c0c324\transformed\jetified-firebase-messaging-24.1.2\jars\classes.jar"
+      resolved="com.google.firebase:firebase-messaging:24.1.2"
+      folder="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\6e0fc76907018d19f4d945ded4c0c324\transformed\jetified-firebase-messaging-24.1.2"
+      manifest="AndroidManifest.xml"
+      resFolder="res"
+      assetsFolder="assets"
+      lintJar="lint.jar"
+      publicResources="public.txt"
+      symbolFile="R.txt"
+      externalAnnotations="annotations.zip"
+      proguardRules="proguard.txt"/>
+  <library
+      name="com.google.firebase:firebase-storage:21.0.2@aar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\95f406239368c31b55cc56294fc04def\transformed\jetified-firebase-storage-21.0.2\jars\classes.jar"
+      resolved="com.google.firebase:firebase-storage:21.0.2"
+      folder="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\95f406239368c31b55cc56294fc04def\transformed\jetified-firebase-storage-21.0.2"
+      manifest="AndroidManifest.xml"
+      resFolder="res"
+      assetsFolder="assets"
+      lintJar="lint.jar"
+      publicResources="public.txt"
+      symbolFile="R.txt"
+      externalAnnotations="annotations.zip"
+      proguardRules="proguard.txt"/>
+  <library
+      name="com.google.firebase:firebase-analytics:22.5.0@aar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\5647030128928f88648c71a9f44b2ff2\transformed\jetified-firebase-analytics-22.5.0\jars\classes.jar"
+      resolved="com.google.firebase:firebase-analytics:22.5.0"
+      folder="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\5647030128928f88648c71a9f44b2ff2\transformed\jetified-firebase-analytics-22.5.0"
+      manifest="AndroidManifest.xml"
+      resFolder="res"
+      assetsFolder="assets"
+      lintJar="lint.jar"
+      publicResources="public.txt"
+      symbolFile="R.txt"
+      externalAnnotations="annotations.zip"
+      proguardRules="proguard.txt"/>
+  <library
+      name="com.google.android.gms:play-services-measurement-api:22.5.0@aar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\3b1831369336e20f0e6f87b4de5aed3d\transformed\jetified-play-services-measurement-api-22.5.0\jars\classes.jar"
+      resolved="com.google.android.gms:play-services-measurement-api:22.5.0"
+      folder="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\3b1831369336e20f0e6f87b4de5aed3d\transformed\jetified-play-services-measurement-api-22.5.0"
+      manifest="AndroidManifest.xml"
+      resFolder="res"
+      assetsFolder="assets"
+      lintJar="lint.jar"
+      publicResources="public.txt"
+      symbolFile="R.txt"
+      externalAnnotations="annotations.zip"
+      proguardRules="proguard.txt"/>
+  <library
+      name="com.google.firebase:firebase-auth-interop:20.0.0@aar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\8035d102c3ccd6ff4ac93be2ecd8bd08\transformed\jetified-firebase-auth-interop-20.0.0\jars\classes.jar"
+      resolved="com.google.firebase:firebase-auth-interop:20.0.0"
+      folder="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\8035d102c3ccd6ff4ac93be2ecd8bd08\transformed\jetified-firebase-auth-interop-20.0.0"
+      manifest="AndroidManifest.xml"
+      resFolder="res"
+      assetsFolder="assets"
+      lintJar="lint.jar"
+      publicResources="public.txt"
+      symbolFile="R.txt"
+      externalAnnotations="annotations.zip"
+      proguardRules="proguard.txt"/>
+  <library
+      name="com.google.firebase:firebase-installations:18.0.0@aar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\4c2ba22bfed166b8fab8e4a559ada06e\transformed\jetified-firebase-installations-18.0.0\jars\classes.jar"
+      resolved="com.google.firebase:firebase-installations:18.0.0"
+      folder="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\4c2ba22bfed166b8fab8e4a559ada06e\transformed\jetified-firebase-installations-18.0.0"
+      manifest="AndroidManifest.xml"
+      resFolder="res"
+      assetsFolder="assets"
+      lintJar="lint.jar"
+      publicResources="public.txt"
+      symbolFile="R.txt"
+      externalAnnotations="annotations.zip"
+      proguardRules="proguard.txt"/>
+  <library
+      name="com.google.firebase:firebase-appcheck:18.0.0@aar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\7d7ba7821c3430671697f98b5d35c744\transformed\jetified-firebase-appcheck-18.0.0\jars\classes.jar"
+      resolved="com.google.firebase:firebase-appcheck:18.0.0"
+      folder="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\7d7ba7821c3430671697f98b5d35c744\transformed\jetified-firebase-appcheck-18.0.0"
+      manifest="AndroidManifest.xml"
+      resFolder="res"
+      assetsFolder="assets"
+      lintJar="lint.jar"
+      publicResources="public.txt"
+      symbolFile="R.txt"
+      externalAnnotations="annotations.zip"
+      proguardRules="proguard.txt"/>
+  <library
+      name="com.google.firebase:firebase-common-ktx:21.0.0@aar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\27198884ed3af17b1d49a2f4da0ef013\transformed\jetified-firebase-common-ktx-21.0.0\jars\classes.jar"
+      resolved="com.google.firebase:firebase-common-ktx:21.0.0"
+      folder="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\27198884ed3af17b1d49a2f4da0ef013\transformed\jetified-firebase-common-ktx-21.0.0"
+      manifest="AndroidManifest.xml"
+      resFolder="res"
+      assetsFolder="assets"
+      lintJar="lint.jar"
+      publicResources="public.txt"
+      symbolFile="R.txt"
+      externalAnnotations="annotations.zip"
+      proguardRules="proguard.txt"/>
+  <library
+      name="com.google.firebase:firebase-common:21.0.0@aar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\9b0c6b44787ae2b078ff7d5588d0b9be\transformed\jetified-firebase-common-21.0.0\jars\classes.jar"
+      resolved="com.google.firebase:firebase-common:21.0.0"
+      folder="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\9b0c6b44787ae2b078ff7d5588d0b9be\transformed\jetified-firebase-common-21.0.0"
+      manifest="AndroidManifest.xml"
+      resFolder="res"
+      assetsFolder="assets"
+      lintJar="lint.jar"
+      publicResources="public.txt"
+      symbolFile="R.txt"
+      externalAnnotations="annotations.zip"
+      proguardRules="proguard.txt"/>
+  <library
+      name="com.google.android.gms:play-services-measurement:22.5.0@aar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\938d535b4e9798add504caf75042e0d1\transformed\jetified-play-services-measurement-22.5.0\jars\classes.jar"
+      resolved="com.google.android.gms:play-services-measurement:22.5.0"
+      folder="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\938d535b4e9798add504caf75042e0d1\transformed\jetified-play-services-measurement-22.5.0"
+      manifest="AndroidManifest.xml"
+      resFolder="res"
+      assetsFolder="assets"
+      lintJar="lint.jar"
+      publicResources="public.txt"
+      symbolFile="R.txt"
+      externalAnnotations="annotations.zip"
+      proguardRules="proguard.txt"/>
+  <library
+      name="com.google.android.gms:play-services-measurement-sdk:22.5.0@aar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\766dcda07a32393332124a2d254c65e0\transformed\jetified-play-services-measurement-sdk-22.5.0\jars\classes.jar"
+      resolved="com.google.android.gms:play-services-measurement-sdk:22.5.0"
+      folder="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\766dcda07a32393332124a2d254c65e0\transformed\jetified-play-services-measurement-sdk-22.5.0"
+      manifest="AndroidManifest.xml"
+      resFolder="res"
+      assetsFolder="assets"
+      lintJar="lint.jar"
+      publicResources="public.txt"
+      symbolFile="R.txt"
+      externalAnnotations="annotations.zip"
+      proguardRules="proguard.txt"/>
+  <library
+      name="androidx.credentials:credentials:1.2.0-rc01@aar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\d58c1a7abfbe6376ab95939f1f3865a8\transformed\jetified-credentials-1.2.0-rc01\jars\classes.jar"
+      resolved="androidx.credentials:credentials:1.2.0-rc01"
+      folder="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\d58c1a7abfbe6376ab95939f1f3865a8\transformed\jetified-credentials-1.2.0-rc01"
+      manifest="AndroidManifest.xml"
+      resFolder="res"
+      assetsFolder="assets"
+      lintJar="lint.jar"
+      publicResources="public.txt"
+      symbolFile="R.txt"
+      externalAnnotations="annotations.zip"
+      proguardRules="proguard.txt"/>
+  <library
+      name="androidx.credentials:credentials-play-services-auth:1.2.0-rc01@aar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\f57eb57f059a995d71f5dc4a93b85ca0\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\jars\classes.jar"
+      resolved="androidx.credentials:credentials-play-services-auth:1.2.0-rc01"
+      folder="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\f57eb57f059a995d71f5dc4a93b85ca0\transformed\jetified-credentials-play-services-auth-1.2.0-rc01"
+      manifest="AndroidManifest.xml"
+      resFolder="res"
+      assetsFolder="assets"
+      lintJar="lint.jar"
+      publicResources="public.txt"
+      symbolFile="R.txt"
+      externalAnnotations="annotations.zip"
+      proguardRules="proguard.txt"/>
+  <library
+      name="com.google.android.gms:play-services-auth:20.7.0@aar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\159184b183ca4ac46c335aa37d22d3cf\transformed\jetified-play-services-auth-20.7.0\jars\classes.jar"
+      resolved="com.google.android.gms:play-services-auth:20.7.0"
+      folder="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\159184b183ca4ac46c335aa37d22d3cf\transformed\jetified-play-services-auth-20.7.0"
+      manifest="AndroidManifest.xml"
+      resFolder="res"
+      assetsFolder="assets"
+      lintJar="lint.jar"
+      publicResources="public.txt"
+      symbolFile="R.txt"
+      externalAnnotations="annotations.zip"
+      proguardRules="proguard.txt"/>
+  <library
+      name="com.google.android.gms:play-services-auth-api-phone:18.0.2@aar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\1451c79520ea566818c09790434ba52c\transformed\jetified-play-services-auth-api-phone-18.0.2\jars\classes.jar"
+      resolved="com.google.android.gms:play-services-auth-api-phone:18.0.2"
+      folder="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\1451c79520ea566818c09790434ba52c\transformed\jetified-play-services-auth-api-phone-18.0.2"
+      manifest="AndroidManifest.xml"
+      resFolder="res"
+      assetsFolder="assets"
+      lintJar="lint.jar"
+      publicResources="public.txt"
+      symbolFile="R.txt"
+      externalAnnotations="annotations.zip"
+      proguardRules="proguard.txt"/>
+  <library
+      name="com.google.android.recaptcha:recaptcha:18.6.1@aar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\1d7714fe10a5b2dc235ec6b6ad546442\transformed\jetified-recaptcha-18.6.1\jars\classes.jar"
+      resolved="com.google.android.recaptcha:recaptcha:18.6.1"
+      folder="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\1d7714fe10a5b2dc235ec6b6ad546442\transformed\jetified-recaptcha-18.6.1"
+      manifest="AndroidManifest.xml"
+      resFolder="res"
+      assetsFolder="assets"
+      lintJar="lint.jar"
+      publicResources="public.txt"
+      symbolFile="R.txt"
+      externalAnnotations="annotations.zip"
+      proguardRules="proguard.txt"/>
+  <library
+      name="com.google.android.play:integrity:1.3.0@aar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\f3c0e03dc36b9447be46d21575ae866a\transformed\jetified-integrity-1.3.0\jars\classes.jar"
+      resolved="com.google.android.play:integrity:1.3.0"
+      folder="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\f3c0e03dc36b9447be46d21575ae866a\transformed\jetified-integrity-1.3.0"
+      manifest="AndroidManifest.xml"
+      resFolder="res"
+      assetsFolder="assets"
+      lintJar="lint.jar"
+      publicResources="public.txt"
+      symbolFile="R.txt"
+      externalAnnotations="annotations.zip"
+      proguardRules="proguard.txt"/>
+  <library
+      name="com.google.firebase:firebase-iid-interop:17.1.0@aar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\c2e51e5ea69c073d844d45ab9836a6da\transformed\jetified-firebase-iid-interop-17.1.0\jars\classes.jar"
+      resolved="com.google.firebase:firebase-iid-interop:17.1.0"
+      folder="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\c2e51e5ea69c073d844d45ab9836a6da\transformed\jetified-firebase-iid-interop-17.1.0"
+      manifest="AndroidManifest.xml"
+      resFolder="res"
+      assetsFolder="assets"
+      lintJar="lint.jar"
+      publicResources="public.txt"
+      symbolFile="R.txt"
+      externalAnnotations="annotations.zip"
+      proguardRules="proguard.txt"/>
+  <library
+      name="com.google.android.gms:play-services-cloud-messaging:17.2.0@aar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\d2c5059893382f507314c972cce322b4\transformed\jetified-play-services-cloud-messaging-17.2.0\jars\classes.jar"
+      resolved="com.google.android.gms:play-services-cloud-messaging:17.2.0"
+      folder="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\d2c5059893382f507314c972cce322b4\transformed\jetified-play-services-cloud-messaging-17.2.0"
+      manifest="AndroidManifest.xml"
+      resFolder="res"
+      assetsFolder="assets"
+      lintJar="lint.jar"
+      publicResources="public.txt"
+      symbolFile="R.txt"
+      externalAnnotations="annotations.zip"
+      proguardRules="proguard.txt"/>
+  <library
+      name="com.google.firebase:firebase-appcheck-interop:17.1.0@aar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\1b114e0adbed479b86c8d624fcf838b4\transformed\jetified-firebase-appcheck-interop-17.1.0\jars\classes.jar"
+      resolved="com.google.firebase:firebase-appcheck-interop:17.1.0"
+      folder="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\1b114e0adbed479b86c8d624fcf838b4\transformed\jetified-firebase-appcheck-interop-17.1.0"
+      manifest="AndroidManifest.xml"
+      resFolder="res"
+      assetsFolder="assets"
+      lintJar="lint.jar"
+      publicResources="public.txt"
+      symbolFile="R.txt"
+      externalAnnotations="annotations.zip"
+      proguardRules="proguard.txt"/>
+  <library
+      name="com.google.android.gms:play-services-measurement-impl:22.5.0@aar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\5939d9a6e76a4a2989c34a1bac131ce7\transformed\jetified-play-services-measurement-impl-22.5.0\jars\classes.jar"
+      resolved="com.google.android.gms:play-services-measurement-impl:22.5.0"
+      folder="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\5939d9a6e76a4a2989c34a1bac131ce7\transformed\jetified-play-services-measurement-impl-22.5.0"
+      manifest="AndroidManifest.xml"
+      resFolder="res"
+      assetsFolder="assets"
+      lintJar="lint.jar"
+      publicResources="public.txt"
+      symbolFile="R.txt"
+      externalAnnotations="annotations.zip"
+      proguardRules="proguard.txt"/>
+  <library
+      name="com.google.android.gms:play-services-fido:20.1.0@aar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\821834508e6ccbdc22dd36b26d5d61b2\transformed\jetified-play-services-fido-20.1.0\jars\classes.jar"
+      resolved="com.google.android.gms:play-services-fido:20.1.0"
+      folder="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\821834508e6ccbdc22dd36b26d5d61b2\transformed\jetified-play-services-fido-20.1.0"
+      manifest="AndroidManifest.xml"
+      resFolder="res"
+      assetsFolder="assets"
+      lintJar="lint.jar"
+      publicResources="public.txt"
+      symbolFile="R.txt"
+      externalAnnotations="annotations.zip"
+      proguardRules="proguard.txt"/>
+  <library
+      name="androidx.activity:activity-ktx:1.10.1@aar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\42f43e24e8a948750119943192fe6d8d\transformed\jetified-activity-ktx-1.10.1\jars\classes.jar"
+      resolved="androidx.activity:activity-ktx:1.10.1"
+      folder="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\42f43e24e8a948750119943192fe6d8d\transformed\jetified-activity-ktx-1.10.1"
+      manifest="AndroidManifest.xml"
+      resFolder="res"
+      assetsFolder="assets"
+      lintJar="lint.jar"
+      publicResources="public.txt"
+      symbolFile="R.txt"
+      externalAnnotations="annotations.zip"
+      proguardRules="proguard.txt"/>
+  <library
+      name="com.google.android.gms:play-services-stats:17.0.2@aar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\f54679af909cf1db011b8e48c41331d0\transformed\jetified-play-services-stats-17.0.2\jars\classes.jar"
+      resolved="com.google.android.gms:play-services-stats:17.0.2"
+      folder="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\f54679af909cf1db011b8e48c41331d0\transformed\jetified-play-services-stats-17.0.2"
+      manifest="AndroidManifest.xml"
+      resFolder="res"
+      assetsFolder="assets"
+      lintJar="lint.jar"
+      publicResources="public.txt"
+      symbolFile="R.txt"
+      externalAnnotations="annotations.zip"
+      proguardRules="proguard.txt"/>
+  <library
+      name="androidx.legacy:legacy-support-core-utils:1.0.0@aar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\d8282ad99a1e8050af9a0e720a0cce2a\transformed\legacy-support-core-utils-1.0.0\jars\classes.jar"
+      resolved="androidx.legacy:legacy-support-core-utils:1.0.0"
+      folder="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\d8282ad99a1e8050af9a0e720a0cce2a\transformed\legacy-support-core-utils-1.0.0"
+      manifest="AndroidManifest.xml"
+      resFolder="res"
+      assetsFolder="assets"
+      lintJar="lint.jar"
+      publicResources="public.txt"
+      symbolFile="R.txt"
+      externalAnnotations="annotations.zip"
+      proguardRules="proguard.txt"/>
+  <library
+      name="androidx.lifecycle:lifecycle-viewmodel-ktx:2.7.0@aar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\f3765d1ea7c9590bfe6a798a85ef2855\transformed\jetified-lifecycle-viewmodel-ktx-2.7.0\jars\classes.jar"
+      resolved="androidx.lifecycle:lifecycle-viewmodel-ktx:2.7.0"
+      folder="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\f3765d1ea7c9590bfe6a798a85ef2855\transformed\jetified-lifecycle-viewmodel-ktx-2.7.0"
+      manifest="AndroidManifest.xml"
+      resFolder="res"
+      assetsFolder="assets"
+      lintJar="lint.jar"
+      publicResources="public.txt"
+      symbolFile="R.txt"
+      externalAnnotations="annotations.zip"
+      proguardRules="proguard.txt"/>
+  <library
+      name="androidx.lifecycle:lifecycle-runtime-ktx:2.7.0@aar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\450a1a8e9bc76cae9831a2ad81974a77\transformed\jetified-lifecycle-runtime-ktx-2.7.0\jars\classes.jar"
+      resolved="androidx.lifecycle:lifecycle-runtime-ktx:2.7.0"
+      folder="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\450a1a8e9bc76cae9831a2ad81974a77\transformed\jetified-lifecycle-runtime-ktx-2.7.0"
+      manifest="AndroidManifest.xml"
+      resFolder="res"
+      assetsFolder="assets"
+      lintJar="lint.jar"
+      publicResources="public.txt"
+      symbolFile="R.txt"
+      externalAnnotations="annotations.zip"
+      proguardRules="proguard.txt"/>
+  <library
+      name="androidx.savedstate:savedstate-ktx:1.2.1@aar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\91c7b00b6041eaaa524a9d0d9f61d7b0\transformed\jetified-savedstate-ktx-1.2.1\jars\classes.jar"
+      resolved="androidx.savedstate:savedstate-ktx:1.2.1"
+      folder="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\91c7b00b6041eaaa524a9d0d9f61d7b0\transformed\jetified-savedstate-ktx-1.2.1"
+      manifest="AndroidManifest.xml"
+      resFolder="res"
+      assetsFolder="assets"
+      lintJar="lint.jar"
+      publicResources="public.txt"
+      symbolFile="R.txt"
+      externalAnnotations="annotations.zip"
+      proguardRules="proguard.txt"/>
+  <library
+      name="androidx.datastore:datastore-preferences-external-protobuf:1.1.7@jar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\modules-2\files-2.1\androidx.datastore\datastore-preferences-external-protobuf\1.1.7\ddd0a2d64e3c928359c993d1291e535d5d7fc9a3\datastore-preferences-external-protobuf-1.1.7.jar"
+      resolved="androidx.datastore:datastore-preferences-external-protobuf:1.1.7"/>
+  <library
+      name="androidx.datastore:datastore-preferences-proto:1.1.7@jar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\modules-2\files-2.1\androidx.datastore\datastore-preferences-proto\1.1.7\6d7430ed8d2b5f2b8675dad8d196ba5dd710921b\datastore-preferences-proto-1.1.7.jar"
+      resolved="androidx.datastore:datastore-preferences-proto:1.1.7"/>
+  <library
+      name="androidx.datastore:datastore-preferences-core-android:1.1.7@aar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\704b2b47fd2076ece00e1fab22670253\transformed\jetified-datastore-preferences-core-release\jars\classes.jar"
+      resolved="androidx.datastore:datastore-preferences-core-android:1.1.7"
+      folder="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\704b2b47fd2076ece00e1fab22670253\transformed\jetified-datastore-preferences-core-release"
+      manifest="AndroidManifest.xml"
+      resFolder="res"
+      assetsFolder="assets"
+      lintJar="lint.jar"
+      publicResources="public.txt"
+      symbolFile="R.txt"
+      externalAnnotations="annotations.zip"
+      proguardRules="proguard.txt"/>
+  <library
+      name="androidx.datastore:datastore-core-okio-jvm:1.1.7@jar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\modules-2\files-2.1\androidx.datastore\datastore-core-okio-jvm\1.1.7\ce08f132812044a9778547b299fd812e34dbd602\datastore-core-okio-jvm-1.1.7.jar"
+      resolved="androidx.datastore:datastore-core-okio-jvm:1.1.7"/>
+  <library
+      name="androidx.datastore:datastore-core-android:1.1.7@aar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\ef617b5e02b87beaca102da7015658bd\transformed\jetified-datastore-core-release\jars\classes.jar"
+      resolved="androidx.datastore:datastore-core-android:1.1.7"
+      folder="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\ef617b5e02b87beaca102da7015658bd\transformed\jetified-datastore-core-release"
+      manifest="AndroidManifest.xml"
+      resFolder="res"
+      assetsFolder="assets"
+      lintJar="lint.jar"
+      publicResources="public.txt"
+      symbolFile="R.txt"
+      externalAnnotations="annotations.zip"
+      proguardRules="proguard.txt"/>
+  <library
+      name="androidx.datastore:datastore-preferences-android:1.1.7@aar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\1b9e12089511d57e15bccf1a027d8611\transformed\jetified-datastore-preferences-release\jars\classes.jar"
+      resolved="androidx.datastore:datastore-preferences-android:1.1.7"
+      folder="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\1b9e12089511d57e15bccf1a027d8611\transformed\jetified-datastore-preferences-release"
+      manifest="AndroidManifest.xml"
+      resFolder="res"
+      assetsFolder="assets"
+      lintJar="lint.jar"
+      publicResources="public.txt"
+      symbolFile="R.txt"
+      externalAnnotations="annotations.zip"
+      proguardRules="proguard.txt"/>
+  <library
+      name="androidx.datastore:datastore-android:1.1.7@aar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\fac2b192c40140b063a3ffb544e27f87\transformed\jetified-datastore-release\jars\classes.jar"
+      resolved="androidx.datastore:datastore-android:1.1.7"
+      folder="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\fac2b192c40140b063a3ffb544e27f87\transformed\jetified-datastore-release"
+      manifest="AndroidManifest.xml"
+      resFolder="res"
+      assetsFolder="assets"
+      lintJar="lint.jar"
+      publicResources="public.txt"
+      symbolFile="R.txt"
+      externalAnnotations="annotations.zip"
+      proguardRules="proguard.txt"/>
+  <library
+      name="androidx.privacysandbox.ads:ads-adservices-java:1.1.0-beta11@aar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\7afb59f1b7ac880aea49342186b8d48e\transformed\jetified-ads-adservices-java-1.1.0-beta11\jars\classes.jar"
+      resolved="androidx.privacysandbox.ads:ads-adservices-java:1.1.0-beta11"
+      folder="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\7afb59f1b7ac880aea49342186b8d48e\transformed\jetified-ads-adservices-java-1.1.0-beta11"
+      manifest="AndroidManifest.xml"
+      resFolder="res"
+      assetsFolder="assets"
+      lintJar="lint.jar"
+      publicResources="public.txt"
+      symbolFile="R.txt"
+      externalAnnotations="annotations.zip"
+      proguardRules="proguard.txt"/>
+  <library
+      name="androidx.privacysandbox.ads:ads-adservices:1.1.0-beta11@aar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\bbbc481738cab471befcfd199b61aa8f\transformed\jetified-ads-adservices-1.1.0-beta11\jars\classes.jar"
+      resolved="androidx.privacysandbox.ads:ads-adservices:1.1.0-beta11"
+      folder="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\bbbc481738cab471befcfd199b61aa8f\transformed\jetified-ads-adservices-1.1.0-beta11"
+      manifest="AndroidManifest.xml"
+      resFolder="res"
+      assetsFolder="assets"
+      lintJar="lint.jar"
+      publicResources="public.txt"
+      symbolFile="R.txt"
+      externalAnnotations="annotations.zip"
+      proguardRules="proguard.txt"/>
+  <library
+      name="org.jetbrains.kotlinx:kotlinx-coroutines-play-services:1.7.3@jar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\modules-2\files-2.1\org.jetbrains.kotlinx\kotlinx-coroutines-play-services\1.7.3\7087d47913cfb0062c9909dacbfc78fe44c5ecff\kotlinx-coroutines-play-services-1.7.3.jar"
+      resolved="org.jetbrains.kotlinx:kotlinx-coroutines-play-services:1.7.3"/>
+  <library
+      name="com.google.firebase:firebase-installations-interop:17.1.1@aar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\18d25df5ccf345ecd4110b431b7aa2e0\transformed\jetified-firebase-installations-interop-17.1.1\jars\classes.jar"
+      resolved="com.google.firebase:firebase-installations-interop:17.1.1"
+      folder="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\18d25df5ccf345ecd4110b431b7aa2e0\transformed\jetified-firebase-installations-interop-17.1.1"
+      manifest="AndroidManifest.xml"
+      resFolder="res"
+      assetsFolder="assets"
+      lintJar="lint.jar"
+      publicResources="public.txt"
+      symbolFile="R.txt"
+      externalAnnotations="annotations.zip"
+      proguardRules="proguard.txt"/>
+  <library
+      name="com.google.firebase:firebase-database-collection:18.0.1@aar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\149e46317564532a92379b6f0822f5f8\transformed\jetified-firebase-database-collection-18.0.1\jars\classes.jar"
+      resolved="com.google.firebase:firebase-database-collection:18.0.1"
+      folder="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\149e46317564532a92379b6f0822f5f8\transformed\jetified-firebase-database-collection-18.0.1"
+      manifest="AndroidManifest.xml"
+      resFolder="res"
+      assetsFolder="assets"
+      lintJar="lint.jar"
+      publicResources="public.txt"
+      symbolFile="R.txt"
+      externalAnnotations="annotations.zip"
+      proguardRules="proguard.txt"/>
+  <library
+      name="com.google.android.gms:play-services-auth-base:18.0.4@aar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\ebcadc3f75e0e5c5c1c0dc79ee14f8b4\transformed\jetified-play-services-auth-base-18.0.4\jars\classes.jar"
+      resolved="com.google.android.gms:play-services-auth-base:18.0.4"
+      folder="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\ebcadc3f75e0e5c5c1c0dc79ee14f8b4\transformed\jetified-play-services-auth-base-18.0.4"
+      manifest="AndroidManifest.xml"
+      resFolder="res"
+      assetsFolder="assets"
+      lintJar="lint.jar"
+      publicResources="public.txt"
+      symbolFile="R.txt"
+      externalAnnotations="annotations.zip"
+      proguardRules="proguard.txt"/>
+  <library
+      name="com.google.android.gms:play-services-base:18.5.0@aar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\991886cf1b45d16e32bbbf960aad85a1\transformed\jetified-play-services-base-18.5.0\jars\classes.jar"
+      resolved="com.google.android.gms:play-services-base:18.5.0"
+      folder="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\991886cf1b45d16e32bbbf960aad85a1\transformed\jetified-play-services-base-18.5.0"
+      manifest="AndroidManifest.xml"
+      resFolder="res"
+      assetsFolder="assets"
+      lintJar="lint.jar"
+      publicResources="public.txt"
+      symbolFile="R.txt"
+      externalAnnotations="annotations.zip"
+      proguardRules="proguard.txt"/>
+  <library
+      name="com.google.android.gms:play-services-tasks:18.2.0@aar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\a76908b67a3ce573f4231ef4b55e13fc\transformed\jetified-play-services-tasks-18.2.0\jars\classes.jar"
+      resolved="com.google.android.gms:play-services-tasks:18.2.0"
+      folder="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\a76908b67a3ce573f4231ef4b55e13fc\transformed\jetified-play-services-tasks-18.2.0"
+      manifest="AndroidManifest.xml"
+      resFolder="res"
+      assetsFolder="assets"
+      lintJar="lint.jar"
+      publicResources="public.txt"
+      symbolFile="R.txt"
+      externalAnnotations="annotations.zip"
+      proguardRules="proguard.txt"/>
+  <library
+      name="com.google.firebase:firebase-measurement-connector:19.0.0@aar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\bf62cb1fbcd3565f5bc34a9dda8c8453\transformed\jetified-firebase-measurement-connector-19.0.0\jars\classes.jar"
+      resolved="com.google.firebase:firebase-measurement-connector:19.0.0"
+      folder="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\bf62cb1fbcd3565f5bc34a9dda8c8453\transformed\jetified-firebase-measurement-connector-19.0.0"
+      manifest="AndroidManifest.xml"
+      resFolder="res"
+      assetsFolder="assets"
+      lintJar="lint.jar"
+      publicResources="public.txt"
+      symbolFile="R.txt"
+      externalAnnotations="annotations.zip"
+      proguardRules="proguard.txt"/>
+  <library
+      name="com.google.android.gms:play-services-ads-identifier:18.0.0@aar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\d2779ddfb5e922d9df42634d06470242\transformed\jetified-play-services-ads-identifier-18.0.0\jars\classes.jar"
+      resolved="com.google.android.gms:play-services-ads-identifier:18.0.0"
+      folder="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\d2779ddfb5e922d9df42634d06470242\transformed\jetified-play-services-ads-identifier-18.0.0"
+      manifest="AndroidManifest.xml"
+      resFolder="res"
+      assetsFolder="assets"
+      lintJar="lint.jar"
+      publicResources="public.txt"
+      symbolFile="R.txt"
+      externalAnnotations="annotations.zip"
+      proguardRules="proguard.txt"/>
+  <library
+      name="com.google.android.gms:play-services-measurement-sdk-api:22.5.0@aar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\644f8aab02837703b5d5041fa5d00f60\transformed\jetified-play-services-measurement-sdk-api-22.5.0\jars\classes.jar"
+      resolved="com.google.android.gms:play-services-measurement-sdk-api:22.5.0"
+      folder="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\644f8aab02837703b5d5041fa5d00f60\transformed\jetified-play-services-measurement-sdk-api-22.5.0"
+      manifest="AndroidManifest.xml"
+      resFolder="res"
+      assetsFolder="assets"
+      lintJar="lint.jar"
+      publicResources="public.txt"
+      symbolFile="R.txt"
+      externalAnnotations="annotations.zip"
+      proguardRules="proguard.txt"/>
+  <library
+      name="com.google.android.gms:play-services-measurement-base:22.5.0@aar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\2940b06cde8a5496e7e97ef882f8e2ef\transformed\jetified-play-services-measurement-base-22.5.0\jars\classes.jar"
+      resolved="com.google.android.gms:play-services-measurement-base:22.5.0"
+      folder="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\2940b06cde8a5496e7e97ef882f8e2ef\transformed\jetified-play-services-measurement-base-22.5.0"
+      manifest="AndroidManifest.xml"
+      resFolder="res"
+      assetsFolder="assets"
+      lintJar="lint.jar"
+      publicResources="public.txt"
+      symbolFile="R.txt"
+      externalAnnotations="annotations.zip"
+      proguardRules="proguard.txt"/>
+  <library
+      name="com.google.android.gms:play-services-basement:18.5.0@aar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\b1e8ff36921186ad3e72da6724604ef9\transformed\jetified-play-services-basement-18.5.0\jars\classes.jar"
+      resolved="com.google.android.gms:play-services-basement:18.5.0"
+      folder="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\b1e8ff36921186ad3e72da6724604ef9\transformed\jetified-play-services-basement-18.5.0"
+      manifest="AndroidManifest.xml"
+      resFolder="res"
+      assetsFolder="assets"
+      lintJar="lint.jar"
+      publicResources="public.txt"
+      symbolFile="R.txt"
+      externalAnnotations="annotations.zip"
+      proguardRules="proguard.txt"/>
+  <library
+      name="androidx.browser:browser:1.4.0@aar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\d46a0aec872a6576e5bf4e272ba1f6e3\transformed\browser-1.4.0\jars\classes.jar"
+      resolved="androidx.browser:browser:1.4.0"
+      folder="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\d46a0aec872a6576e5bf4e272ba1f6e3\transformed\browser-1.4.0"
+      manifest="AndroidManifest.xml"
+      resFolder="res"
+      assetsFolder="assets"
+      lintJar="lint.jar"
+      publicResources="public.txt"
+      symbolFile="R.txt"
+      externalAnnotations="annotations.zip"
+      proguardRules="proguard.txt"/>
+  <library
+      name="androidx.appcompat:appcompat-resources:1.1.0@aar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\dc3a8d5e94445f52d401213b63f54fff\transformed\jetified-appcompat-resources-1.1.0\jars\classes.jar"
+      resolved="androidx.appcompat:appcompat-resources:1.1.0"
+      folder="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\dc3a8d5e94445f52d401213b63f54fff\transformed\jetified-appcompat-resources-1.1.0"
+      manifest="AndroidManifest.xml"
+      resFolder="res"
+      assetsFolder="assets"
+      lintJar="lint.jar"
+      publicResources="public.txt"
+      symbolFile="R.txt"
+      externalAnnotations="annotations.zip"
+      proguardRules="proguard.txt"/>
+  <library
+      name="androidx.drawerlayout:drawerlayout:1.0.0@aar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\afe236e05f98ec8e7908097040d20ae8\transformed\drawerlayout-1.0.0\jars\classes.jar"
+      resolved="androidx.drawerlayout:drawerlayout:1.0.0"
+      folder="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\afe236e05f98ec8e7908097040d20ae8\transformed\drawerlayout-1.0.0"
+      manifest="AndroidManifest.xml"
+      resFolder="res"
+      assetsFolder="assets"
+      lintJar="lint.jar"
+      publicResources="public.txt"
+      symbolFile="R.txt"
+      externalAnnotations="annotations.zip"
+      proguardRules="proguard.txt"/>
+  <library
+      name="androidx.coordinatorlayout:coordinatorlayout:1.0.0@aar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\bcaa69b8325aa889b7037c21e352ef02\transformed\coordinatorlayout-1.0.0\jars\classes.jar"
+      resolved="androidx.coordinatorlayout:coordinatorlayout:1.0.0"
+      folder="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\bcaa69b8325aa889b7037c21e352ef02\transformed\coordinatorlayout-1.0.0"
+      manifest="AndroidManifest.xml"
+      resFolder="res"
+      assetsFolder="assets"
+      lintJar="lint.jar"
+      publicResources="public.txt"
+      symbolFile="R.txt"
+      externalAnnotations="annotations.zip"
+      proguardRules="proguard.txt"/>
+  <library
+      name="androidx.transition:transition:1.4.1@aar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\295187619f4761ea83f815c6a8d4b78f\transformed\transition-1.4.1\jars\classes.jar"
+      resolved="androidx.transition:transition:1.4.1"
+      folder="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\295187619f4761ea83f815c6a8d4b78f\transformed\transition-1.4.1"
+      manifest="AndroidManifest.xml"
+      resFolder="res"
+      assetsFolder="assets"
+      lintJar="lint.jar"
+      publicResources="public.txt"
+      symbolFile="R.txt"
+      externalAnnotations="annotations.zip"
+      proguardRules="proguard.txt"/>
+  <library
+      name="androidx.vectordrawable:vectordrawable-animated:1.1.0@aar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\e9db79e6a84d5cf2189f221127f97306\transformed\vectordrawable-animated-1.1.0\jars\classes.jar"
+      resolved="androidx.vectordrawable:vectordrawable-animated:1.1.0"
+      folder="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\e9db79e6a84d5cf2189f221127f97306\transformed\vectordrawable-animated-1.1.0"
+      manifest="AndroidManifest.xml"
+      resFolder="res"
+      assetsFolder="assets"
+      lintJar="lint.jar"
+      publicResources="public.txt"
+      symbolFile="R.txt"
+      externalAnnotations="annotations.zip"
+      proguardRules="proguard.txt"/>
+  <library
+      name="androidx.vectordrawable:vectordrawable:1.1.0@aar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\13897a9e63c08809ab7e077c1ec27cf1\transformed\vectordrawable-1.1.0\jars\classes.jar"
+      resolved="androidx.vectordrawable:vectordrawable:1.1.0"
+      folder="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\13897a9e63c08809ab7e077c1ec27cf1\transformed\vectordrawable-1.1.0"
+      manifest="AndroidManifest.xml"
+      resFolder="res"
+      assetsFolder="assets"
+      lintJar="lint.jar"
+      publicResources="public.txt"
+      symbolFile="R.txt"
+      externalAnnotations="annotations.zip"
+      proguardRules="proguard.txt"/>
+  <library
+      name="androidx.swiperefreshlayout:swiperefreshlayout:1.0.0@aar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\f417c64ac44c8468ee062fe5379155db\transformed\swiperefreshlayout-1.0.0\jars\classes.jar"
+      resolved="androidx.swiperefreshlayout:swiperefreshlayout:1.0.0"
+      folder="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\f417c64ac44c8468ee062fe5379155db\transformed\swiperefreshlayout-1.0.0"
+      manifest="AndroidManifest.xml"
+      resFolder="res"
+      assetsFolder="assets"
+      lintJar="lint.jar"
+      publicResources="public.txt"
+      symbolFile="R.txt"
+      externalAnnotations="annotations.zip"
+      proguardRules="proguard.txt"/>
+  <library
+      name="androidx.asynclayoutinflater:asynclayoutinflater:1.0.0@aar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\9ef7aa90ae3a0f8fbef7273a419ba2ee\transformed\asynclayoutinflater-1.0.0\jars\classes.jar"
+      resolved="androidx.asynclayoutinflater:asynclayoutinflater:1.0.0"
+      folder="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\9ef7aa90ae3a0f8fbef7273a419ba2ee\transformed\asynclayoutinflater-1.0.0"
+      manifest="AndroidManifest.xml"
+      resFolder="res"
+      assetsFolder="assets"
+      lintJar="lint.jar"
+      publicResources="public.txt"
+      symbolFile="R.txt"
+      externalAnnotations="annotations.zip"
+      proguardRules="proguard.txt"/>
+  <library
+      name="androidx.localbroadcastmanager:localbroadcastmanager:1.1.0@aar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\629f3874f24eab423d102f258d1220c8\transformed\localbroadcastmanager-1.1.0\jars\classes.jar"
+      resolved="androidx.localbroadcastmanager:localbroadcastmanager:1.1.0"
+      folder="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\629f3874f24eab423d102f258d1220c8\transformed\localbroadcastmanager-1.1.0"
+      manifest="AndroidManifest.xml"
+      resFolder="res"
+      assetsFolder="assets"
+      lintJar="lint.jar"
+      publicResources="public.txt"
+      symbolFile="R.txt"
+      externalAnnotations="annotations.zip"
+      proguardRules="proguard.txt"/>
+  <library
+      name="androidx.exifinterface:exifinterface:1.4.1@aar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\e8dadaa0c08f37eefa8fd22d8d4ec311\transformed\exifinterface-1.4.1\jars\classes.jar"
+      resolved="androidx.exifinterface:exifinterface:1.4.1"
+      folder="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\e8dadaa0c08f37eefa8fd22d8d4ec311\transformed\exifinterface-1.4.1"
+      manifest="AndroidManifest.xml"
+      resFolder="res"
+      assetsFolder="assets"
+      lintJar="lint.jar"
+      publicResources="public.txt"
+      symbolFile="R.txt"
+      externalAnnotations="annotations.zip"
+      proguardRules="proguard.txt"/>
+  <library
+      name="androidx.profileinstaller:profileinstaller:1.4.0@aar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\94510b264e192998a6153006e3f53c86\transformed\jetified-profileinstaller-1.4.0\jars\classes.jar"
+      resolved="androidx.profileinstaller:profileinstaller:1.4.0"
+      folder="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\94510b264e192998a6153006e3f53c86\transformed\jetified-profileinstaller-1.4.0"
+      manifest="AndroidManifest.xml"
+      resFolder="res"
+      assetsFolder="assets"
+      lintJar="lint.jar"
+      publicResources="public.txt"
+      symbolFile="R.txt"
+      externalAnnotations="annotations.zip"
+      proguardRules="proguard.txt"/>
+  <library
+      name="androidx.interpolator:interpolator:1.0.0@aar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\defb8e9d63b5c5aadb298276cb0f96a8\transformed\interpolator-1.0.0\jars\classes.jar"
+      resolved="androidx.interpolator:interpolator:1.0.0"
+      folder="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\defb8e9d63b5c5aadb298276cb0f96a8\transformed\interpolator-1.0.0"
+      manifest="AndroidManifest.xml"
+      resFolder="res"
+      assetsFolder="assets"
+      lintJar="lint.jar"
+      publicResources="public.txt"
+      symbolFile="R.txt"
+      externalAnnotations="annotations.zip"
+      proguardRules="proguard.txt"/>
+  <library
+      name="com.google.firebase:firebase-components:18.0.0@aar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\0f892830029c0c5a37130d084a5ac8e9\transformed\jetified-firebase-components-18.0.0\jars\classes.jar"
+      resolved="com.google.firebase:firebase-components:18.0.0"
+      folder="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\0f892830029c0c5a37130d084a5ac8e9\transformed\jetified-firebase-components-18.0.0"
+      manifest="AndroidManifest.xml"
+      resFolder="res"
+      assetsFolder="assets"
+      lintJar="lint.jar"
+      publicResources="public.txt"
+      symbolFile="R.txt"
+      externalAnnotations="annotations.zip"
+      proguardRules="proguard.txt"/>
+  <library
+      name="androidx.concurrent:concurrent-futures:1.1.0@jar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\modules-2\files-2.1\androidx.concurrent\concurrent-futures\1.1.0\50b7fb98350d5f42a4e49704b03278542293ba48\concurrent-futures-1.1.0.jar"
+      resolved="androidx.concurrent:concurrent-futures:1.1.0"/>
+  <library
+      name="com.google.firebase:firebase-datatransport:18.2.0@aar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\0ee37fc48ef6620f3f425d5834d569a3\transformed\jetified-firebase-datatransport-18.2.0\jars\classes.jar"
+      resolved="com.google.firebase:firebase-datatransport:18.2.0"
+      folder="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\0ee37fc48ef6620f3f425d5834d569a3\transformed\jetified-firebase-datatransport-18.2.0"
+      manifest="AndroidManifest.xml"
+      resFolder="res"
+      assetsFolder="assets"
+      lintJar="lint.jar"
+      publicResources="public.txt"
+      symbolFile="R.txt"
+      externalAnnotations="annotations.zip"
+      proguardRules="proguard.txt"/>
+  <library
+      name="com.google.android.datatransport:transport-backend-cct:3.1.9@aar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\66f0c81e21ae4b2dbe93d3cb5bdc32d8\transformed\jetified-transport-backend-cct-3.1.9\jars\classes.jar"
+      resolved="com.google.android.datatransport:transport-backend-cct:3.1.9"
+      folder="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\66f0c81e21ae4b2dbe93d3cb5bdc32d8\transformed\jetified-transport-backend-cct-3.1.9"
+      manifest="AndroidManifest.xml"
+      resFolder="res"
+      assetsFolder="assets"
+      lintJar="lint.jar"
+      publicResources="public.txt"
+      symbolFile="R.txt"
+      externalAnnotations="annotations.zip"
+      proguardRules="proguard.txt"/>
+  <library
+      name="com.google.firebase:firebase-encoders-json:18.0.0@aar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\5d3d9f963525248abb5cc7aef64fb64b\transformed\jetified-firebase-encoders-json-18.0.0\jars\classes.jar"
+      resolved="com.google.firebase:firebase-encoders-json:18.0.0"
+      folder="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\5d3d9f963525248abb5cc7aef64fb64b\transformed\jetified-firebase-encoders-json-18.0.0"
+      manifest="AndroidManifest.xml"
+      resFolder="res"
+      assetsFolder="assets"
+      lintJar="lint.jar"
+      publicResources="public.txt"
+      symbolFile="R.txt"
+      externalAnnotations="annotations.zip"
+      proguardRules="proguard.txt"/>
+  <library
+      name="com.google.android.datatransport:transport-runtime:3.1.9@aar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\a96792f186431cafced816969d85564a\transformed\jetified-transport-runtime-3.1.9\jars\classes.jar"
+      resolved="com.google.android.datatransport:transport-runtime:3.1.9"
+      folder="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\a96792f186431cafced816969d85564a\transformed\jetified-transport-runtime-3.1.9"
+      manifest="AndroidManifest.xml"
+      resFolder="res"
+      assetsFolder="assets"
+      lintJar="lint.jar"
+      publicResources="public.txt"
+      symbolFile="R.txt"
+      externalAnnotations="annotations.zip"
+      proguardRules="proguard.txt"/>
+  <library
+      name="com.google.firebase:firebase-encoders-proto:16.0.0@jar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\modules-2\files-2.1\com.google.firebase\firebase-encoders-proto\16.0.0\a42d5fd83b96ae7b73a8617d29c94703e18c9992\firebase-encoders-proto-16.0.0.jar"
+      resolved="com.google.firebase:firebase-encoders-proto:16.0.0"/>
+  <library
+      name="com.google.android.datatransport:transport-api:3.1.0@aar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\8a9c16cea4327c882c1486b865c21f21\transformed\jetified-transport-api-3.1.0\jars\classes.jar"
+      resolved="com.google.android.datatransport:transport-api:3.1.0"
+      folder="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\8a9c16cea4327c882c1486b865c21f21\transformed\jetified-transport-api-3.1.0"
+      manifest="AndroidManifest.xml"
+      resFolder="res"
+      assetsFolder="assets"
+      lintJar="lint.jar"
+      publicResources="public.txt"
+      symbolFile="R.txt"
+      externalAnnotations="annotations.zip"
+      proguardRules="proguard.txt"/>
+  <library
+      name="com.google.firebase:firebase-encoders:17.0.0@jar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\modules-2\files-2.1\com.google.firebase\firebase-encoders\17.0.0\26f52dc549c42575b155f8c720e84059ee600a85\firebase-encoders-17.0.0.jar"
+      resolved="com.google.firebase:firebase-encoders:17.0.0"/>
+  <library
+      name="androidx.collection:collection-ktx:1.1.0@jar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\modules-2\files-2.1\androidx.collection\collection-ktx\1.1.0\f807b2f366f7b75142a67d2f3c10031065b5168\collection-ktx-1.1.0.jar"
+      resolved="androidx.collection:collection-ktx:1.1.0"/>
+  <library
+      name="androidx.cursoradapter:cursoradapter:1.0.0@aar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\5aa82cfaad53e51d850051c3fb50d194\transformed\cursoradapter-1.0.0\jars\classes.jar"
+      resolved="androidx.cursoradapter:cursoradapter:1.0.0"
+      folder="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\5aa82cfaad53e51d850051c3fb50d194\transformed\cursoradapter-1.0.0"
+      manifest="AndroidManifest.xml"
+      resFolder="res"
+      assetsFolder="assets"
+      lintJar="lint.jar"
+      publicResources="public.txt"
+      symbolFile="R.txt"
+      externalAnnotations="annotations.zip"
+      proguardRules="proguard.txt"/>
+  <library
+      name="androidx.window.extensions.core:core:1.0.0@aar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\73751e47af800515dfd40790335a043d\transformed\jetified-core-1.0.0\jars\classes.jar"
+      resolved="androidx.window.extensions.core:core:1.0.0"
+      folder="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\73751e47af800515dfd40790335a043d\transformed\jetified-core-1.0.0"
+      manifest="AndroidManifest.xml"
+      resFolder="res"
+      assetsFolder="assets"
+      lintJar="lint.jar"
+      publicResources="public.txt"
+      symbolFile="R.txt"
+      externalAnnotations="annotations.zip"
+      proguardRules="proguard.txt"/>
+  <library
+      name="androidx.documentfile:documentfile:1.0.0@aar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\610cc54a9525d18f0c2fb1656d7365d6\transformed\documentfile-1.0.0\jars\classes.jar"
+      resolved="androidx.documentfile:documentfile:1.0.0"
+      folder="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\610cc54a9525d18f0c2fb1656d7365d6\transformed\documentfile-1.0.0"
+      manifest="AndroidManifest.xml"
+      resFolder="res"
+      assetsFolder="assets"
+      lintJar="lint.jar"
+      publicResources="public.txt"
+      symbolFile="R.txt"
+      externalAnnotations="annotations.zip"
+      proguardRules="proguard.txt"/>
+  <library
+      name="androidx.print:print:1.0.0@aar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\b9ea558e64c3e0d23997c70b6ee1fe7c\transformed\print-1.0.0\jars\classes.jar"
+      resolved="androidx.print:print:1.0.0"
+      folder="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\b9ea558e64c3e0d23997c70b6ee1fe7c\transformed\print-1.0.0"
+      manifest="AndroidManifest.xml"
+      resFolder="res"
+      assetsFolder="assets"
+      lintJar="lint.jar"
+      publicResources="public.txt"
+      symbolFile="R.txt"
+      externalAnnotations="annotations.zip"
+      proguardRules="proguard.txt"/>
+  <library
+      name="com.google.android.libraries.identity.googleid:googleid:1.1.0@aar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\596eab156c36d17945357e39867f7008\transformed\jetified-googleid-1.1.0\jars\classes.jar"
+      resolved="com.google.android.libraries.identity.googleid:googleid:1.1.0"
+      folder="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\596eab156c36d17945357e39867f7008\transformed\jetified-googleid-1.1.0"
+      manifest="AndroidManifest.xml"
+      resFolder="res"
+      assetsFolder="assets"
+      lintJar="lint.jar"
+      publicResources="public.txt"
+      symbolFile="R.txt"
+      externalAnnotations="annotations.zip"
+      proguardRules="proguard.txt"/>
+  <library
+      name="io.grpc:grpc-okhttp:1.62.2@jar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\modules-2\files-2.1\io.grpc\grpc-okhttp\1.62.2\2d8b802e7fe17c1577527195fd53a2e7355b3541\grpc-okhttp-1.62.2.jar"
+      resolved="io.grpc:grpc-okhttp:1.62.2"/>
+  <library
+      name="com.squareup.okio:okio-jvm:3.4.0@jar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\modules-2\files-2.1\com.squareup.okio\okio-jvm\3.4.0\4e8bd78a52ab935ce383d0092646922154295e54\okio-jvm-3.4.0.jar"
+      resolved="com.squareup.okio:okio-jvm:3.4.0"/>
+  <library
+      name="org.jetbrains.kotlin:kotlin-parcelize-runtime:1.9.22@jar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\modules-2\files-2.1\org.jetbrains.kotlin\kotlin-parcelize-runtime\1.9.22\de4a21d6560cadd035c69ba3af3ad1afecc95299\kotlin-parcelize-runtime-1.9.22.jar"
+      resolved="org.jetbrains.kotlin:kotlin-parcelize-runtime:1.9.22"/>
+  <library
+      name="org.jetbrains.kotlin:kotlin-android-extensions-runtime:1.9.22@jar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\modules-2\files-2.1\org.jetbrains.kotlin\kotlin-android-extensions-runtime\1.9.22\ee3bc0c3b55cb516ac92d6a093e1b939166b86a2\kotlin-android-extensions-runtime-1.9.22.jar"
+      resolved="org.jetbrains.kotlin:kotlin-android-extensions-runtime:1.9.22"/>
+  <library
+      name="org.jspecify:jspecify:1.0.0@jar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\modules-2\files-2.1\org.jspecify\jspecify\1.0.0\7425a601c1c7ec76645a78d22b8c6a627edee507\jspecify-1.0.0.jar"
+      resolved="org.jspecify:jspecify:1.0.0"/>
+  <library
+      name="com.google.firebase:firebase-annotations:16.2.0@jar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\modules-2\files-2.1\com.google.firebase\firebase-annotations\16.2.0\ba0806703ca285d03fa9c888b5868f101134a501\firebase-annotations-16.2.0.jar"
+      resolved="com.google.firebase:firebase-annotations:16.2.0"/>
+  <library
+      name="com.google.firebase:protolite-well-known-types:18.0.1@aar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\4c33fab3736e605bad19c7f89b996db2\transformed\jetified-protolite-well-known-types-18.0.1\jars\classes.jar"
+      resolved="com.google.firebase:protolite-well-known-types:18.0.1"
+      folder="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\4c33fab3736e605bad19c7f89b996db2\transformed\jetified-protolite-well-known-types-18.0.1"
+      manifest="AndroidManifest.xml"
+      resFolder="res"
+      assetsFolder="assets"
+      lintJar="lint.jar"
+      publicResources="public.txt"
+      symbolFile="R.txt"
+      externalAnnotations="annotations.zip"
+      proguardRules="proguard.txt"/>
+  <library
+      name="io.grpc:grpc-android:1.62.2@aar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\c56cb8276eaa94a87522b91f3d7f0ebc\transformed\jetified-grpc-android-1.62.2\jars\classes.jar"
+      resolved="io.grpc:grpc-android:1.62.2"
+      folder="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\c56cb8276eaa94a87522b91f3d7f0ebc\transformed\jetified-grpc-android-1.62.2"
+      manifest="AndroidManifest.xml"
+      resFolder="res"
+      assetsFolder="assets"
+      lintJar="lint.jar"
+      publicResources="public.txt"
+      symbolFile="R.txt"
+      externalAnnotations="annotations.zip"
+      proguardRules="proguard.txt"/>
+  <library
+      name="io.grpc:grpc-protobuf-lite:1.62.2@jar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\modules-2\files-2.1\io.grpc\grpc-protobuf-lite\1.62.2\9d807d2a0e34bd7284a5336186f57cf241090920\grpc-protobuf-lite-1.62.2.jar"
+      resolved="io.grpc:grpc-protobuf-lite:1.62.2"/>
+  <library
+      name="io.grpc:grpc-stub:1.62.2@jar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\modules-2\files-2.1\io.grpc\grpc-stub\1.62.2\fc1e85697502d96d6c912e8dd2a56f46f1aba050\grpc-stub-1.62.2.jar"
+      resolved="io.grpc:grpc-stub:1.62.2"/>
+  <library
+      name="io.grpc:grpc-util:1.62.2@jar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\modules-2\files-2.1\io.grpc\grpc-util\1.62.2\98c4138f09fb57c3ad6cbeffb31ed73e302038f7\grpc-util-1.62.2.jar"
+      resolved="io.grpc:grpc-util:1.62.2"/>
+  <library
+      name="io.grpc:grpc-core:1.62.2@jar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\modules-2\files-2.1\io.grpc\grpc-core\1.62.2\5808049a5e33eba6f248a68d58e75399a68f2784\grpc-core-1.62.2.jar"
+      resolved="io.grpc:grpc-core:1.62.2"/>
+  <library
+      name="io.grpc:grpc-context:1.62.2@jar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\modules-2\files-2.1\io.grpc\grpc-context\1.62.2\69e86c35140b3b1718d65635bb54ccecc4c12f14\grpc-context-1.62.2.jar"
+      resolved="io.grpc:grpc-context:1.62.2"/>
+  <library
+      name="io.grpc:grpc-api:1.62.2@jar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\modules-2\files-2.1\io.grpc\grpc-api\1.62.2\a93b6ee3761d48edd9a9279f20a58be1a245ad01\grpc-api-1.62.2.jar"
+      resolved="io.grpc:grpc-api:1.62.2"/>
+  <library
+      name="com.google.guava:guava:32.1.3-android@jar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\modules-2\files-2.1\com.google.guava\guava\32.1.3-android\ea090dd85ca2fa12d42d054369df888665230dd7\guava-32.1.3-android.jar"
+      resolved="com.google.guava:guava:32.1.3-android"/>
+  <library
+      name="com.google.errorprone:error_prone_annotations:2.26.0@jar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\modules-2\files-2.1\com.google.errorprone\error_prone_annotations\2.26.0\c513866fd91bb46587500440a80fa943e95d12d9\error_prone_annotations-2.26.0.jar"
+      resolved="com.google.errorprone:error_prone_annotations:2.26.0"/>
+  <library
+      name="com.google.guava:listenablefuture:9999.0-empty-to-avoid-conflict-with-guava@jar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\modules-2\files-2.1\com.google.guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\b421526c5f297295adef1c886e5246c39d4ac629\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar"
+      resolved="com.google.guava:listenablefuture:9999.0-empty-to-avoid-conflict-with-guava"/>
+  <library
+      name="com.google.android.play:core-common:2.0.3@aar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\599dbc147e081c7be1a95e6c6be68df7\transformed\jetified-core-common-2.0.3\jars\classes.jar"
+      resolved="com.google.android.play:core-common:2.0.3"
+      folder="C:\Users\ZBOOK PRO\.gradle\caches\8.12\transforms\599dbc147e081c7be1a95e6c6be68df7\transformed\jetified-core-common-2.0.3"
+      manifest="AndroidManifest.xml"
+      resFolder="res"
+      assetsFolder="assets"
+      lintJar="lint.jar"
+      publicResources="public.txt"
+      symbolFile="R.txt"
+      externalAnnotations="annotations.zip"
+      proguardRules="proguard.txt"/>
+  <library
+      name="javax.inject:javax.inject:1@jar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\modules-2\files-2.1\javax.inject\javax.inject\1\6975da39a7040257bd51d21a231b76c915872d38\javax.inject-1.jar"
+      resolved="javax.inject:javax.inject:1"/>
+  <library
+      name="com.google.protobuf:protobuf-javalite:3.25.5@jar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\modules-2\files-2.1\com.google.protobuf\protobuf-javalite\3.25.5\272641fe157ed7c4a22f8d4c347bcd7f6eac8887\protobuf-javalite-3.25.5.jar"
+      resolved="com.google.protobuf:protobuf-javalite:3.25.5"/>
+  <library
+      name="io.perfmark:perfmark-api:0.26.0@jar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\modules-2\files-2.1\io.perfmark\perfmark-api\0.26.0\ef65452adaf20bf7d12ef55913aba24037b82738\perfmark-api-0.26.0.jar"
+      resolved="io.perfmark:perfmark-api:0.26.0"/>
+  <library
+      name="com.google.code.findbugs:jsr305:3.0.2@jar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\modules-2\files-2.1\com.google.code.findbugs\jsr305\3.0.2\25ea2e8b0c338a877313bd4672d3fe056ea78f0d\jsr305-3.0.2.jar"
+      resolved="com.google.code.findbugs:jsr305:3.0.2"/>
+  <library
+      name="com.google.guava:failureaccess:1.0.1@jar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\modules-2\files-2.1\com.google.guava\failureaccess\1.0.1\1dcf1de382a0bf95a3d8b0849546c88bac1292c9\failureaccess-1.0.1.jar"
+      resolved="com.google.guava:failureaccess:1.0.1"/>
+  <library
+      name="org.checkerframework:checker-qual:3.37.0@jar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\modules-2\files-2.1\org.checkerframework\checker-qual\3.37.0\ba74746d38026581c12166e164bb3c15e90cc4ea\checker-qual-3.37.0.jar"
+      resolved="org.checkerframework:checker-qual:3.37.0"/>
+  <library
+      name="com.google.code.gson:gson:2.10.1@jar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\modules-2\files-2.1\com.google.code.gson\gson\2.10.1\b3add478d4382b78ea20b1671390a858002feb6c\gson-2.10.1.jar"
+      resolved="com.google.code.gson:gson:2.10.1"/>
+  <library
+      name="com.google.android:annotations:4.1.1.4@jar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\modules-2\files-2.1\com.google.android\annotations\4.1.1.4\a1678ba907bf92691d879fef34e1a187038f9259\annotations-4.1.1.4.jar"
+      resolved="com.google.android:annotations:4.1.1.4"/>
+  <library
+      name="org.codehaus.mojo:animal-sniffer-annotations:1.23@jar"
+      jars="C:\Users\ZBOOK PRO\.gradle\caches\modules-2\files-2.1\org.codehaus.mojo\animal-sniffer-annotations\1.23\3c0daebd5f0e1ce72cc50c818321ac957aeb5d70\animal-sniffer-annotations-1.23.jar"
+      resolved="org.codehaus.mojo:animal-sniffer-annotations:1.23"/>
+</libraries>

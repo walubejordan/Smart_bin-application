@@ -1,0 +1,4 @@
+#Wed Nov 19 01:00:14 EAT 2025
+base.0=D\:\\smart_bin\\android\\app\\build\\intermediates\\dex\\release\\minifyReleaseWithR8\\classes.dex
+path.0=classes.dex
+renamed.0=classes.dex
