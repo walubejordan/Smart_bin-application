@@ -43,3 +43,33 @@ app.*.map.json
 /android/app/debug
 /android/app/profile
 /android/app/release
+
+build/
+android/app/build/
+ios/Pods/
+.idea/
+.gradle/
+pubspec.lock
+
+# Common Android/Java/Gradle/VS Code exclusions
+Android/
+*.apk
+*.aab
+.vscode/
+bin/
+build/
+.gradle/
+
+# Ignore build artifacts and caches
+/android/build/
+/ios/build/
+/build/
+.gradle/
+*.apk
+*.aab
+
+# Git LFS already tracks the media files you specified,
+# but let's ensure other common large files are ignored:
+.vscode/
+.idea/
+.DS_Store
